@@ -1,0 +1,36 @@
+<RCC>
+  <qresource prefix="/">
+    <file>resources/menu.png</file>
+    <file>resources/help_outline.png</file>
+    <file>resources/home.png</file>
+    <file>resources/meter.png</file>
+    <file>resources/settings.png</file>
+    <file>resources/tune.png</file>
+    <file>resources/view_headline.png</file>
+    <file>resources/warning_amber.png</file>
+    <file>resources/disconnect.png</file>
+    <file>resources/OFF.png</file>
+    <file>resources/ON.png</file>
+    <file>resources/alarm.png</file>
+    <file>resources/arrow_orange.png</file>
+    <file>resources/bin.png</file>
+    <file>resources/business-card.png</file>
+    <file>resources/Capture2.JPG</file>
+    <file>resources/connect.png</file>
+    <file>resources/cable.png</file>
+    <file>resources/delete.png</file>
+    <file>resources/dust.png</file>
+    <file>resources/grid.png</file>
+    <file>resources/monitor.png</file>
+    <file>resources/quit.png</file>
+    <file>resources/send.png</file>
+    <file>resources/sigma1.png</file>
+    <file>resources/sigma2.jpg</file>
+    <file>resources/SigmaIco.ico</file>
+    <file>resources/ssyss.png</file>
+    <file>resources/unlocked.png</file>
+    <file>resources/warning (1).png</file>
+    <file>resources/warning.png</file>
+    <file>resources/wts.png</file>
+  </qresource>
+</RCC>

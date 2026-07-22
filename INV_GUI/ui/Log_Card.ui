@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QFrame" name="card_log">
+      <property name="styleSheet">
+       <string notr="true">QFrame#card_log
+{
+    background: #1C232D;
+    border: 1px solid #2F3945;
+    border-radius: 10px;
+}
+
+QFrame#warn_frame
+{
+    background: #5b1d1d ;
+    border: 1px solid #474646;
+    border-radius: 8px;
+    padding-left: 2px;
+    margin: 1px;
+
+    color: #FFAB40;
+
+    font-family: &quot;Inter&quot;;
+    font-size: 13pt;
+    font-weight: 600;
+}
+
+QFrame#warn_frame:hover
+{
+    border: 1px solid #2B2B2B;
+}
+
+QFrame#warn_frame:focus
+{
+    border: 1px solid #2B2B2B;
+}
+
+/*Title_frame*/
+QFrame#Title_frame
+{
+    background: #5b1d1d;
+  
+    padding-left: 0px;
+    margin: 1px;
+
+    color: #FFAB40;
+
+    font-family: &quot;Inter&quot;;
+    font-size: 13pt;
+    font-weight: 600;
+}
+/*info_frame*/
+QFrame#info_frame
+{
+    background: #792727;
+    border: 1px solid #474646;
+    border-radius: 8px;
+    padding-left: 2px;
+    margin: 1px;
+
+    color: #FFAB40;
+
+    font-family: &quot;Inter&quot;;
+    font-size: 13pt;
+    font-weight: 600;
+}
+
+
+
+QLabel#titleText
+{
+    color: #c13e3e;
+    background: transparent;
+    border: none;
+    font: 500 13pt &quot;Roboto&quot;;
+    padding-left: 6px;
+}
+
+/* ===================================Clear Buttons=================================== */
+
+
+/* ON Buttons - UNCLICKED */
+QPushButton{
+	border-radius: 10px;
+	font: 400 9pt &quot;Inter&quot;;
+/*font-family :&quot;Segoe UI&quot;;*/
+  	font-weight: bold;
+    font-size: 14px;
+	
+    background-color: #000000; /*green */
+    color: #E5E2E1; /*font color*/
+	border-radius: 5px;
+    qproperty-icon: url(:/resources/bin.png);
+
+
+}
+
+/* ON Buttons - CLICKED/ACTIVE */
+QPushButton:checked {
+    background-color: #725CAD; /* Gray */
+    color: #FFE3A9;
+    border: 0px solid #1B5E20;
+	border-radius: 5px;
+
+}
+/* ON Buttons - HOVER */
+
+QPushButton:hover {
+    background-color: #1C232D; /* darker green */
+	border-radius: 5px;
+
+}
+
+
+
+QPushButton:pressed {
+    background-color: #07090b;
+	border-radius: 5px;
+    padding-bottom: 2px;
+ color: #c13e3e; /*font color*/
+}
+/* ====================================================================== */
+
+
+
+
+
+
+</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_4">
+       <item row="0" column="0">
+        <widget class="QFrame" name="warn_frame">
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout" stretch="1,9">
+          <item>
+           <widget class="QFrame" name="Title_frame">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout" stretch="2,5,1">
+             <property name="topMargin">
+              <number>6</number>
+             </property>
+             <property name="bottomMargin">
+              <number>6</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="titleText">
+               <property name="text">
+                <string>ACTIVE WARNINGS</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="clear_button">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="text">
+                <string>Clear</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="info_frame">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_2">
+             <item row="0" column="0">
+              <widget class="QListWidget" name="listWidget">
+               <property name="styleSheet">
+                <string notr="true">/* ===========================
+   QListWidget / QListView
+   =========================== */
+
+QListWidget,
+QListView
+{
+    background-color: #11161C;
+    border: 1px solid #2F3945;
+    border-radius: 10px;
+    outline: none;
+    padding: 6px;
+}
+
+
+/* ===========================
+   Items
+   =========================== */
+
+QListWidget::item,
+QListView::item
+{
+    background: #792727;
+    border: 1px solid #2F3945;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 3px;
+}
+
+QListWidget::item:hover,
+QListView::item:hover
+{
+    background: #252D38;
+    border: 1px solid #3E4957;
+}
+
+QListWidget::item:selected,
+QListView::item:selected
+{
+    background: #2A3440;
+    border: 1px solid #4A90E2;
+}
+
+
+/* ===========================
+   Scroll Bar
+   =========================== */
+
+QScrollBar:vertical
+{
+    background: transparent;
+    width: 8px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical
+{
+    background: #47515E;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover
+{
+    background: #5B6675;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical
+{
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical
+{
+    background: transparent;
+}</string>
+               </property>
+               <item>
+                <property name="text">
+                 <string>Low Voltage</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Grid Out of Range</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Battery Low</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Over Tempreture</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>DC Link Out of Margin</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

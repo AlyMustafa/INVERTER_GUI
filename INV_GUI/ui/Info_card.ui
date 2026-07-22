@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>882</width>
+    <height>643</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QFrame" name="parent_frame">
+      <property name="styleSheet">
+       <string notr="true">
+
+QFrame#parent_frame
+{
+    background: #11161c;
+    border: 2px solid #3cbddf;
+    border-radius: 16px;
+    padding-left: 2px;
+    margin: 1px;
+
+    color: #FFAB40;
+
+    font-family: &quot;Inter&quot;;
+    font-size: 13pt;
+    font-weight: 600;
+}
+
+QLabel#tilte_text
+{
+	font: 600 18pt &quot;Montserrat&quot;;
+    color: #3cbddf;
+
+    
+    padding-left: 6px;
+}
+Line#line{
+ border: 1.5px  solid #192833
+}
+
+
+/* ====================================================================== */</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout" stretch="0,2">
+       <item>
+        <widget class="QFrame" name="title_frame">
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_2">
+          <item row="0" column="0">
+           <widget class="QLabel" name="tilte_text">
+            <property name="text">
+             <string>INPUT (Grid)</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_3">
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout" stretch="1,0,1">
+          <item>
+           <widget class="QFrame" name="info_1">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_2">
+             <item alignment="Qt::AlignmentFlag::AlignVCenter">
+              <widget class="QFrame" name="frame">
+               <property name="frameShape">
+                <enum>QFrame::Shape::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Raised</enum>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_2">
+                <item>
+                 <widget class="QLabel" name="title_1">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #3cbddf;
+
+	font: 700 20pt &quot;Montserrat&quot;;
+    font-weight: 600;
+
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Grid Voltage :</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="label_2">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #e0e0e0;
+	font: 700 20pt &quot;Roboto&quot;;
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>234234 V</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item alignment="Qt::AlignmentFlag::AlignVCenter">
+              <widget class="QFrame" name="frame_10">
+               <property name="frameShape">
+                <enum>QFrame::Shape::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Raised</enum>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_5">
+                <property name="spacing">
+                 <number>6</number>
+                </property>
+                <property name="leftMargin">
+                 <number>9</number>
+                </property>
+                <property name="topMargin">
+                 <number>9</number>
+                </property>
+                <property name="rightMargin">
+                 <number>9</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>9</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="title_2">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #3cbddf;
+
+	font: 700 20pt &quot;Montserrat&quot;;
+    font-weight: 600;
+
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Grid Voltage :</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="label_3">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #e0e0e0;
+	font: 700 20pt &quot;Roboto&quot;;
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>234234 V</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="line_frame">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_3">
+             <property name="topMargin">
+              <number>90</number>
+             </property>
+             <property name="bottomMargin">
+              <number>90</number>
+             </property>
+             <item row="0" column="0">
+              <widget class="Line" name="line">
+               <property name="styleSheet">
+                <string notr="true"/>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Plain</enum>
+               </property>
+               <property name="orientation">
+                <enum>Qt::Orientation::Vertical</enum>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="info_2">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_4">
+             <item alignment="Qt::AlignmentFlag::AlignVCenter">
+              <widget class="QFrame" name="frame_11">
+               <property name="frameShape">
+                <enum>QFrame::Shape::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Raised</enum>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_6">
+                <property name="spacing">
+                 <number>6</number>
+                </property>
+                <property name="leftMargin">
+                 <number>9</number>
+                </property>
+                <property name="topMargin">
+                 <number>9</number>
+                </property>
+                <property name="rightMargin">
+                 <number>9</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>9</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="title_3">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #3cbddf;
+
+	font: 700 20pt &quot;Montserrat&quot;;
+    font-weight: 600;
+
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Grid Voltage :</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="label_5">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #e0e0e0;
+	font: 700 20pt &quot;Roboto&quot;;
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>234234 V</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item alignment="Qt::AlignmentFlag::AlignVCenter">
+              <widget class="QFrame" name="frame_5">
+               <property name="frameShape">
+                <enum>QFrame::Shape::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Raised</enum>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_3">
+                <item>
+                 <widget class="QLabel" name="title_4">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #3cbddf;
+
+	font: 700 20pt &quot;Montserrat&quot;;
+    font-weight: 600;
+
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>Grid Voltage :</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="label_4">
+                  <property name="styleSheet">
+                   <string notr="true">QLabel
+{
+    color: #e0e0e0;
+	font: 700 20pt &quot;Roboto&quot;;
+    padding-left: 6px;
+}</string>
+                  </property>
+                  <property name="text">
+                   <string>234234 V</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>882</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="../resources/resources.qrc"/>
+ </resources>
+ <connections/>
+</ui>

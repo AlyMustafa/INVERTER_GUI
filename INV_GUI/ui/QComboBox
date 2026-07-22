@@ -1,0 +1,3643 @@
+# -*- coding: utf-8 -*-
+
+################################################################################
+## Form generated from reading UI file 'main_window.ui'
+##
+## Created by: Qt User Interface Compiler version 6.8.0
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
+
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
+    QFont, QFontDatabase, QGradient, QIcon,
+    QImage, QKeySequence, QLinearGradient, QPainter,
+    QPalette, QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QAbstractItemView, QApplication, QButtonGroup, QComboBox,
+    QFrame, QGridLayout, QGroupBox, QHBoxLayout,
+    QHeaderView, QLabel, QLayout, QLineEdit,
+    QMainWindow, QPushButton, QSizePolicy, QSpacerItem,
+    QStatusBar, QTabWidget, QTableWidget, QTableWidgetItem,
+    QTextBrowser, QTextEdit, QVBoxLayout, QWidget)
+import resources_rc
+
+class Ui_MainWindow(object):
+    def setupUi(self, MainWindow):
+        if not MainWindow.objectName():
+            MainWindow.setObjectName(u"MainWindow")
+        MainWindow.resize(1589, 896)
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(MainWindow.sizePolicy().hasHeightForWidth())
+        MainWindow.setSizePolicy(sizePolicy)
+        MainWindow.setMinimumSize(QSize(800, 600))
+        MainWindow.setMaximumSize(QSize(16777215, 16777215))
+        MainWindow.setMouseTracking(True)
+        icon = QIcon()
+        icon.addFile(u":/resources/SigmaIco.ico", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        MainWindow.setWindowIcon(icon)
+        MainWindow.setStyleSheet(u"")
+        MainWindow.setIconSize(QSize(20, 20))
+        MainWindow.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonIconOnly)
+        MainWindow.setTabShape(QTabWidget.TabShape.Rounded)
+        self.centralwidget = QWidget(MainWindow)
+        self.centralwidget.setObjectName(u"centralwidget")
+        sizePolicy.setHeightForWidth(self.centralwidget.sizePolicy().hasHeightForWidth())
+        self.centralwidget.setSizePolicy(sizePolicy)
+        self.centralwidget.setStyleSheet(u"")
+        self.gridLayout_22 = QGridLayout(self.centralwidget)
+        self.gridLayout_22.setObjectName(u"gridLayout_22")
+        self.Tabs = QTabWidget(self.centralwidget)
+        self.Tabs.setObjectName(u"Tabs")
+        sizePolicy.setHeightForWidth(self.Tabs.sizePolicy().hasHeightForWidth())
+        self.Tabs.setSizePolicy(sizePolicy)
+        self.Tabs.setMaximumSize(QSize(16777215, 16777215))
+        self.Tabs.setStyleSheet(u"\n"
+"/* ----- Main Stylesheet for Control Panel ----- */\n"
+"\n"
+"\n"
+"/* ----- Main Stylesheet for Control Panel ----- */\n"
+"\n"
+"QTabBar::tab {\n"
+"    background: #f2f2f2;\n"
+"    border: 1px solid #ccc;\n"
+"    border-top-left-radius: 10px;\n"
+"    border-top-right-radius: 10px;\n"
+"    padding: 4px 13px;\n"
+"    margin-right: 2px;\n"
+"    color: black;\n"
+"  	font-weight: bold;\n"
+"	font: 700 9pt \"Segoe UI\";\n"
+"    font-size: 13px;\n"
+"\n"
+"}\n"
+"\n"
+"QTabBar::tab:selected {\n"
+"    background: white;\n"
+"    border-bottom-color: white;\n"
+"}\n"
+"\n"
+"QTabBar::tab:!selected {\n"
+"    margin-top: 2px;\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"/* ----- State Information Section ----- */\n"
+"QLabel#state_label {\n"
+"    font-weight: bold;\n"
+"    color: #333333;\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"/* ----- Section Headers ----- */\n"
+"QLabel[text^=\"System:\"],\n"
+"QLabel[text^=\"Rectifier:\"],\n"
+"QLabel[text^=\"Buck:\"],\n"
+"QLabel[text^=\"Bat_SW:\"],\n"
+"QLabel[text^=\"ByPass:\"],\n"
+"QLabel[text^=\"Rel 5:\"] {\n"
+"    font-weig"
+                        "ht: bold;\n"
+"    color: #2c3e50;\n"
+"    padding-right: 10px;\n"
+"}\n"
+"")
+        self.Tabs.setTabShape(QTabWidget.TabShape.Rounded)
+        self.Tabs.setIconSize(QSize(15, 15))
+        self.Tabs.setElideMode(Qt.TextElideMode.ElideLeft)
+        self.Tabs.setTabsClosable(False)
+        self.system_tab = QWidget()
+        self.system_tab.setObjectName(u"system_tab")
+        self.system_tab.setStyleSheet(u"")
+        self.gridLayout_7 = QGridLayout(self.system_tab)
+        self.gridLayout_7.setObjectName(u"gridLayout_7")
+        self.gridLayout_6 = QGridLayout()
+        self.gridLayout_6.setSpacing(0)
+        self.gridLayout_6.setObjectName(u"gridLayout_6")
+        self.gridLayout_6.setSizeConstraint(QLayout.SizeConstraint.SetDefaultConstraint)
+        self.connection_wid = QWidget(self.system_tab)
+        self.connection_wid.setObjectName(u"connection_wid")
+        sizePolicy.setHeightForWidth(self.connection_wid.sizePolicy().hasHeightForWidth())
+        self.connection_wid.setSizePolicy(sizePolicy)
+        self.connection_wid.setMaximumSize(QSize(350, 16777215))
+        self.connection_wid.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
+        self.connection_wid.setAutoFillBackground(False)
+        self.gridLayout_18 = QGridLayout(self.connection_wid)
+        self.gridLayout_18.setObjectName(u"gridLayout_18")
+        self.gridLayout_18.setContentsMargins(0, 0, 0, 0)
+        self.frame_4 = QFrame(self.connection_wid)
+        self.frame_4.setObjectName(u"frame_4")
+        self.frame_4.setMinimumSize(QSize(0, 157))
+        self.frame_4.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_4.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_4 = QVBoxLayout(self.frame_4)
+        self.verticalLayout_4.setObjectName(u"verticalLayout_4")
+        self.verticalLayout_4.setContentsMargins(9, -1, -1, 20)
+        self.frame_5 = QFrame(self.frame_4)
+        self.frame_5.setObjectName(u"frame_5")
+        sizePolicy.setHeightForWidth(self.frame_5.sizePolicy().hasHeightForWidth())
+        self.frame_5.setSizePolicy(sizePolicy)
+        self.frame_5.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_5.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_20 = QGridLayout(self.frame_5)
+        self.gridLayout_20.setSpacing(0)
+        self.gridLayout_20.setObjectName(u"gridLayout_20")
+        self.gridLayout_20.setContentsMargins(0, 0, 0, 0)
+        self.connect_p = QPushButton(self.frame_5)
+        self.connect_p.setObjectName(u"connect_p")
+        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.connect_p.sizePolicy().hasHeightForWidth())
+        self.connect_p.setSizePolicy(sizePolicy1)
+        self.connect_p.setMinimumSize(QSize(42, 12))
+        self.connect_p.setMaximumSize(QSize(16777215, 40))
+        self.connect_p.setStyleSheet(u"/* ----- Connect Button Styles ----- */\n"
+"QPushButton#connect_p {\n"
+"    min-width: 40px;\n"
+"    min-height: 10;\n"
+"    border: 1px solid #999999;\n"
+"    border-radius: 10px;\n"
+"    padding: 0px;\n"
+"   font-family: \"Segoe UI\";\n"
+"    font-size: 17px;\n"
+"  	font-weight: bold;\n"
+"}\n"
+"\n"
+"/* Disconnected State (Default) */\n"
+"QPushButton#connect_p {\n"
+"    background-color: #37918d; /* Green */\n"
+"    color: white;\n"
+"    qproperty-icon: url(:/resources/com_2.png);\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect_p:hover {\n"
+"    background-color: #2c7571; /* Darker green */\n"
+"}\n"
+"\n"
+"QPushButton#connect_p:pressed {\n"
+"    background-color: #2c7571; /* Dark green */\n"
+"\n"
+"}\n"
+"\n"
+"/* Connected State */\n"
+"QPushButton#connect_p:checked {\n"
+"    background-color: #F44336; /* Red */\n"
+"    qproperty-icon: url(:/resources/quit.png);\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect_p:checked:hover {\n"
+"    background-color: #C62828; /* Darker red */\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect_p:checked:p"
+                        "ressed {\n"
+"   /* background-color: #B71C1C; /* Dark red */\n"
+" background-color: #37918d;\n"
+"\n"
+"}")
+        icon1 = QIcon()
+        icon1.addFile(u":/Icons/com_2.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        icon1.addFile(u":/Icons/quit.png", QSize(), QIcon.Mode.Normal, QIcon.State.On)
+        self.connect_p.setIcon(icon1)
+        self.connect_p.setCheckable(True)
+
+        self.gridLayout_20.addWidget(self.connect_p, 0, 0, 1, 1)
+
+
+        self.verticalLayout_4.addWidget(self.frame_5)
+
+        self.frame_27 = QFrame(self.frame_4)
+        self.frame_27.setObjectName(u"frame_27")
+        sizePolicy.setHeightForWidth(self.frame_27.sizePolicy().hasHeightForWidth())
+        self.frame_27.setSizePolicy(sizePolicy)
+        self.frame_27.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_27.setFrameShadow(QFrame.Shadow.Raised)
+        self.horizontalLayout_5 = QHBoxLayout(self.frame_27)
+        self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
+        self.horizontalLayout_5.setContentsMargins(0, 0, 0, 0)
+        self.com_comboBox = QComboBox(self.frame_27)
+        self.com_comboBox.setObjectName(u"com_comboBox")
+        sizePolicy2 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Maximum)
+        sizePolicy2.setHorizontalStretch(0)
+        sizePolicy2.setVerticalStretch(0)
+        sizePolicy2.setHeightForWidth(self.com_comboBox.sizePolicy().hasHeightForWidth())
+        self.com_comboBox.setSizePolicy(sizePolicy2)
+        self.com_comboBox.setMaximumSize(QSize(16777215, 30))
+        font = QFont()
+        font.setFamilies([u"Segoe UI"])
+        font.setBold(True)
+        self.com_comboBox.setFont(font)
+        self.com_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.horizontalLayout_5.addWidget(self.com_comboBox)
+
+        self.baud_comboBox = QComboBox(self.frame_27)
+        self.baud_comboBox.setObjectName(u"baud_comboBox")
+        sizePolicy2.setHeightForWidth(self.baud_comboBox.sizePolicy().hasHeightForWidth())
+        self.baud_comboBox.setSizePolicy(sizePolicy2)
+        self.baud_comboBox.setMaximumSize(QSize(16777215, 30))
+        self.baud_comboBox.setFont(font)
+        self.baud_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.horizontalLayout_5.addWidget(self.baud_comboBox)
+
+
+        self.verticalLayout_4.addWidget(self.frame_27)
+
+
+        self.gridLayout_18.addWidget(self.frame_4, 0, 0, 1, 1)
+
+
+        self.gridLayout_6.addWidget(self.connection_wid, 0, 0, 1, 1)
+
+        self.Browser_wid = QWidget(self.system_tab)
+        self.Browser_wid.setObjectName(u"Browser_wid")
+        sizePolicy.setHeightForWidth(self.Browser_wid.sizePolicy().hasHeightForWidth())
+        self.Browser_wid.setSizePolicy(sizePolicy)
+        self.Browser_wid.setMaximumSize(QSize(16777215, 16777215))
+        self.horizontalLayout_7 = QHBoxLayout(self.Browser_wid)
+        self.horizontalLayout_7.setSpacing(0)
+        self.horizontalLayout_7.setObjectName(u"horizontalLayout_7")
+        self.horizontalLayout_7.setContentsMargins(0, 0, 0, 0)
+        self.frame = QFrame(self.Browser_wid)
+        self.frame.setObjectName(u"frame")
+        sizePolicy3 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Expanding)
+        sizePolicy3.setHorizontalStretch(0)
+        sizePolicy3.setVerticalStretch(0)
+        sizePolicy3.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
+        self.frame.setSizePolicy(sizePolicy3)
+        self.frame.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_13 = QGridLayout(self.frame)
+        self.gridLayout_13.setObjectName(u"gridLayout_13")
+        self.gridLayout_13.setContentsMargins(0, 0, 0, 0)
+        self.groupBox_2 = QGroupBox(self.frame)
+        self.groupBox_2.setObjectName(u"groupBox_2")
+        sizePolicy4 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
+        sizePolicy4.setHorizontalStretch(0)
+        sizePolicy4.setVerticalStretch(0)
+        sizePolicy4.setHeightForWidth(self.groupBox_2.sizePolicy().hasHeightForWidth())
+        self.groupBox_2.setSizePolicy(sizePolicy4)
+        self.groupBox_2.setMaximumSize(QSize(16777215, 16777215))
+        self.groupBox_2.setFont(font)
+        self.groupBox_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+        self.gridLayout_15 = QGridLayout(self.groupBox_2)
+        self.gridLayout_15.setObjectName(u"gridLayout_15")
+        self.ctrlPnl_groupBox = QGroupBox(self.groupBox_2)
+        self.ctrlPnl_groupBox.setObjectName(u"ctrlPnl_groupBox")
+        self.ctrlPnl_groupBox.setEnabled(True)
+        sizePolicy.setHeightForWidth(self.ctrlPnl_groupBox.sizePolicy().hasHeightForWidth())
+        self.ctrlPnl_groupBox.setSizePolicy(sizePolicy)
+        self.ctrlPnl_groupBox.setMaximumSize(QSize(400, 500))
+        self.ctrlPnl_groupBox.setFont(font)
+        self.ctrlPnl_groupBox.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+        self.ctrlPnl_groupBox.setFlat(False)
+        self.ctrlPnl_groupBox.setCheckable(False)
+        self.verticalLayout_8 = QVBoxLayout(self.ctrlPnl_groupBox)
+        self.verticalLayout_8.setObjectName(u"verticalLayout_8")
+        self.verticalLayout_8.setContentsMargins(11, 0, 11, 0)
+        self.gridLayout_4 = QGridLayout()
+        self.gridLayout_4.setObjectName(u"gridLayout_4")
+        self.gridLayout_4.setHorizontalSpacing(16)
+        self.gridLayout_4.setVerticalSpacing(11)
+        self.gridLayout_4.setContentsMargins(18, 10, 14, 9)
+        self.batSw_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.bat_GP = QButtonGroup(MainWindow)
+        self.bat_GP.setObjectName(u"bat_GP")
+        self.bat_GP.addButton(self.batSw_on_p)
+        self.batSw_on_p.setObjectName(u"batSw_on_p")
+        sizePolicy.setHeightForWidth(self.batSw_on_p.sizePolicy().hasHeightForWidth())
+        self.batSw_on_p.setSizePolicy(sizePolicy)
+        self.batSw_on_p.setMinimumSize(QSize(0, 0))
+        self.batSw_on_p.setFont(font)
+        self.batSw_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.batSw_on_p.setCheckable(True)
+        self.batSw_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.batSw_on_p, 2, 1, 1, 1)
+
+        self.rec_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.rec_GP = QButtonGroup(MainWindow)
+        self.rec_GP.setObjectName(u"rec_GP")
+        self.rec_GP.addButton(self.rec_off_p)
+        self.rec_off_p.setObjectName(u"rec_off_p")
+        sizePolicy.setHeightForWidth(self.rec_off_p.sizePolicy().hasHeightForWidth())
+        self.rec_off_p.setSizePolicy(sizePolicy)
+        self.rec_off_p.setMinimumSize(QSize(0, 0))
+        self.rec_off_p.setFont(font)
+        self.rec_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.rec_off_p.setCheckable(True)
+        self.rec_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.rec_off_p, 1, 2, 1, 1)
+
+        self.label_5 = QLabel(self.ctrlPnl_groupBox)
+        self.label_5.setObjectName(u"label_5")
+        sizePolicy5 = QSizePolicy(QSizePolicy.Policy.MinimumExpanding, QSizePolicy.Policy.Preferred)
+        sizePolicy5.setHorizontalStretch(0)
+        sizePolicy5.setVerticalStretch(0)
+        sizePolicy5.setHeightForWidth(self.label_5.sizePolicy().hasHeightForWidth())
+        self.label_5.setSizePolicy(sizePolicy5)
+        self.label_5.setFont(font)
+        self.label_5.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label_5, 3, 0, 1, 1)
+
+        self.batSw_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.bat_GP.addButton(self.batSw_off_p)
+        self.batSw_off_p.setObjectName(u"batSw_off_p")
+        sizePolicy.setHeightForWidth(self.batSw_off_p.sizePolicy().hasHeightForWidth())
+        self.batSw_off_p.setSizePolicy(sizePolicy)
+        self.batSw_off_p.setMinimumSize(QSize(0, 0))
+        self.batSw_off_p.setFont(font)
+        self.batSw_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.batSw_off_p.setCheckable(True)
+        self.batSw_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.batSw_off_p, 2, 2, 1, 1)
+
+        self.label_3 = QLabel(self.ctrlPnl_groupBox)
+        self.label_3.setObjectName(u"label_3")
+        self.label_3.setFont(font)
+        self.label_3.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label_3, 4, 0, 1, 1)
+
+        self.sys_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.sys_GP = QButtonGroup(MainWindow)
+        self.sys_GP.setObjectName(u"sys_GP")
+        self.sys_GP.addButton(self.sys_on_p)
+        self.sys_on_p.setObjectName(u"sys_on_p")
+        self.sys_on_p.setEnabled(True)
+        sizePolicy.setHeightForWidth(self.sys_on_p.sizePolicy().hasHeightForWidth())
+        self.sys_on_p.setSizePolicy(sizePolicy)
+        self.sys_on_p.setMinimumSize(QSize(0, 0))
+        self.sys_on_p.setFont(font)
+        self.sys_on_p.setMouseTracking(True)
+        self.sys_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.sys_on_p.setCheckable(True)
+        self.sys_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.sys_on_p, 0, 1, 1, 1)
+
+        self.label_4 = QLabel(self.ctrlPnl_groupBox)
+        self.label_4.setObjectName(u"label_4")
+        self.label_4.setFont(font)
+        self.label_4.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label_4, 1, 0, 1, 1)
+
+        self.rel5_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.rel5_GP = QButtonGroup(MainWindow)
+        self.rel5_GP.setObjectName(u"rel5_GP")
+        self.rel5_GP.addButton(self.rel5_off_p)
+        self.rel5_off_p.setObjectName(u"rel5_off_p")
+        sizePolicy.setHeightForWidth(self.rel5_off_p.sizePolicy().hasHeightForWidth())
+        self.rel5_off_p.setSizePolicy(sizePolicy)
+        self.rel5_off_p.setMinimumSize(QSize(0, 0))
+        self.rel5_off_p.setFont(font)
+        self.rel5_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.rel5_off_p.setCheckable(True)
+        self.rel5_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.rel5_off_p, 5, 2, 1, 1)
+
+        self.label_2 = QLabel(self.ctrlPnl_groupBox)
+        self.label_2.setObjectName(u"label_2")
+        self.label_2.setFont(font)
+        self.label_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label_2, 0, 0, 1, 1)
+
+        self.label_6 = QLabel(self.ctrlPnl_groupBox)
+        self.label_6.setObjectName(u"label_6")
+        self.label_6.setFont(font)
+        self.label_6.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label_6, 2, 0, 1, 1)
+
+        self.buck_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.buck_GP = QButtonGroup(MainWindow)
+        self.buck_GP.setObjectName(u"buck_GP")
+        self.buck_GP.addButton(self.buck_on_p)
+        self.buck_on_p.setObjectName(u"buck_on_p")
+        sizePolicy.setHeightForWidth(self.buck_on_p.sizePolicy().hasHeightForWidth())
+        self.buck_on_p.setSizePolicy(sizePolicy)
+        self.buck_on_p.setMinimumSize(QSize(0, 0))
+        self.buck_on_p.setFont(font)
+        self.buck_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.buck_on_p.setCheckable(True)
+        self.buck_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.buck_on_p, 3, 1, 1, 1)
+
+        self.sys_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.sys_GP.addButton(self.sys_off_p)
+        self.sys_off_p.setObjectName(u"sys_off_p")
+        sizePolicy.setHeightForWidth(self.sys_off_p.sizePolicy().hasHeightForWidth())
+        self.sys_off_p.setSizePolicy(sizePolicy)
+        self.sys_off_p.setMinimumSize(QSize(0, 0))
+        self.sys_off_p.setFont(font)
+        self.sys_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.sys_off_p.setCheckable(True)
+        self.sys_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.sys_off_p, 0, 2, 1, 1)
+
+        self.rel5_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.rel5_GP.addButton(self.rel5_on_p)
+        self.rel5_on_p.setObjectName(u"rel5_on_p")
+        sizePolicy.setHeightForWidth(self.rel5_on_p.sizePolicy().hasHeightForWidth())
+        self.rel5_on_p.setSizePolicy(sizePolicy)
+        self.rel5_on_p.setMinimumSize(QSize(0, 0))
+        self.rel5_on_p.setFont(font)
+        self.rel5_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.rel5_on_p.setCheckable(True)
+        self.rel5_on_p.setChecked(False)
+        self.rel5_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.rel5_on_p, 5, 1, 1, 1)
+
+        self.label = QLabel(self.ctrlPnl_groupBox)
+        self.label.setObjectName(u"label")
+        self.label.setFont(font)
+        self.label.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;")
+
+        self.gridLayout_4.addWidget(self.label, 5, 0, 1, 1)
+
+        self.rec_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.rec_GP.addButton(self.rec_on_p)
+        self.rec_on_p.setObjectName(u"rec_on_p")
+        sizePolicy.setHeightForWidth(self.rec_on_p.sizePolicy().hasHeightForWidth())
+        self.rec_on_p.setSizePolicy(sizePolicy)
+        self.rec_on_p.setMinimumSize(QSize(0, 0))
+        self.rec_on_p.setFont(font)
+        self.rec_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.rec_on_p.setCheckable(True)
+        self.rec_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.rec_on_p, 1, 1, 1, 1)
+
+        self.bypass_on_p = QPushButton(self.ctrlPnl_groupBox)
+        self.bypass_GP = QButtonGroup(MainWindow)
+        self.bypass_GP.setObjectName(u"bypass_GP")
+        self.bypass_GP.addButton(self.bypass_on_p)
+        self.bypass_on_p.setObjectName(u"bypass_on_p")
+        sizePolicy.setHeightForWidth(self.bypass_on_p.sizePolicy().hasHeightForWidth())
+        self.bypass_on_p.setSizePolicy(sizePolicy)
+        self.bypass_on_p.setMinimumSize(QSize(0, 0))
+        self.bypass_on_p.setFont(font)
+        self.bypass_on_p.setStyleSheet(u"/* ON Buttons - UNCHECKED */\n"
+"QPushButton {\n"
+"    border-radius: 10px;\n"
+"    background-color: #48a74c;\n"
+"    color: #ffffff;\n"
+"    font-family: \"Segoe UI\";\n"
+"    font-weight: bold;\n"
+"    font-size: 16px;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER when UNCHECKED */\n"
+"QPushButton:hover {\n"
+"    background-color: #3c8b3e;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - CHECKED (Pressed or Activated) */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ON Buttons - HOVER while CHECKED */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787;\n"
+"}\n"
+"\n"
+"/* ON Buttons - PRESSED */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"    padding-bottom: 4px;\n"
+"}\n"
+"")
+        self.bypass_on_p.setCheckable(True)
+        self.bypass_on_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.bypass_on_p, 4, 1, 1, 1)
+
+        self.buck_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.buck_GP.addButton(self.buck_off_p)
+        self.buck_off_p.setObjectName(u"buck_off_p")
+        sizePolicy.setHeightForWidth(self.buck_off_p.sizePolicy().hasHeightForWidth())
+        self.buck_off_p.setSizePolicy(sizePolicy)
+        self.buck_off_p.setMinimumSize(QSize(0, 0))
+        self.buck_off_p.setFont(font)
+        self.buck_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.buck_off_p.setCheckable(True)
+        self.buck_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.buck_off_p, 3, 2, 1, 1)
+
+        self.bypass_off_p = QPushButton(self.ctrlPnl_groupBox)
+        self.bypass_GP.addButton(self.bypass_off_p)
+        self.bypass_off_p.setObjectName(u"bypass_off_p")
+        sizePolicy.setHeightForWidth(self.bypass_off_p.sizePolicy().hasHeightForWidth())
+        self.bypass_off_p.setSizePolicy(sizePolicy)
+        self.bypass_off_p.setMinimumSize(QSize(0, 0))
+        self.bypass_off_p.setFont(font)
+        self.bypass_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"    color: #ffffff;\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;\n"
+"	\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 10px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 10px;\n"
+"    padding-bottom: 4px;\n"
+"\n"
+"\n"
+"}")
+        self.bypass_off_p.setCheckable(True)
+        self.bypass_off_p.setAutoExclusive(True)
+
+        self.gridLayout_4.addWidget(self.bypass_off_p, 4, 2, 1, 1)
+
+        self.gridLayout_4.setColumnStretch(0, 1)
+        self.gridLayout_4.setColumnStretch(1, 2)
+        self.gridLayout_4.setColumnStretch(2, 2)
+
+        self.verticalLayout_8.addLayout(self.gridLayout_4)
+
+        self.frame_39 = QFrame(self.ctrlPnl_groupBox)
+        self.frame_39.setObjectName(u"frame_39")
+        sizePolicy.setHeightForWidth(self.frame_39.sizePolicy().hasHeightForWidth())
+        self.frame_39.setSizePolicy(sizePolicy)
+        self.frame_39.setMaximumSize(QSize(16777215, 70))
+        self.frame_39.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_39.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_25 = QHBoxLayout(self.frame_39)
+        self.horizontalLayout_25.setSpacing(5)
+        self.horizontalLayout_25.setObjectName(u"horizontalLayout_25")
+        self.horizontalLayout_25.setContentsMargins(19, 0, 10, 0)
+        self.label_13 = QLabel(self.frame_39)
+        self.label_13.setObjectName(u"label_13")
+        self.label_13.setMaximumSize(QSize(50, 16777215))
+        self.label_13.setFont(font)
+        self.label_13.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;\n"
+"	")
+
+        self.horizontalLayout_25.addWidget(self.label_13)
+
+        self.state_comboBox = QComboBox(self.frame_39)
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.addItem("")
+        self.state_comboBox.setObjectName(u"state_comboBox")
+        sizePolicy.setHeightForWidth(self.state_comboBox.sizePolicy().hasHeightForWidth())
+        self.state_comboBox.setSizePolicy(sizePolicy)
+        self.state_comboBox.setMaximumSize(QSize(16777215, 35))
+        self.state_comboBox.setFont(font)
+        self.state_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.horizontalLayout_25.addWidget(self.state_comboBox)
+
+
+        self.verticalLayout_8.addWidget(self.frame_39)
+
+
+        self.gridLayout_15.addWidget(self.ctrlPnl_groupBox, 0, 0, 1, 1)
+
+        self.frame_16 = QFrame(self.groupBox_2)
+        self.frame_16.setObjectName(u"frame_16")
+        sizePolicy.setHeightForWidth(self.frame_16.sizePolicy().hasHeightForWidth())
+        self.frame_16.setSizePolicy(sizePolicy)
+        self.frame_16.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_16.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_16.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_30 = QGridLayout(self.frame_16)
+        self.gridLayout_30.setObjectName(u"gridLayout_30")
+        self.gridLayout_30.setContentsMargins(0, 14, 0, 13)
+        self.frame_11 = QFrame(self.frame_16)
+        self.frame_11.setObjectName(u"frame_11")
+        self.frame_11.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_11.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_11.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_19 = QGridLayout(self.frame_11)
+        self.gridLayout_19.setObjectName(u"gridLayout_19")
+        self.sysCtrl_comboBox = QComboBox(self.frame_11)
+        self.sysCtrl_comboBox.addItem("")
+        self.sysCtrl_comboBox.addItem("")
+        self.sysCtrl_comboBox.addItem("")
+        self.sysCtrl_comboBox.setObjectName(u"sysCtrl_comboBox")
+        sizePolicy3.setHeightForWidth(self.sysCtrl_comboBox.sizePolicy().hasHeightForWidth())
+        self.sysCtrl_comboBox.setSizePolicy(sizePolicy3)
+        self.sysCtrl_comboBox.setMaximumSize(QSize(250, 40))
+        self.sysCtrl_comboBox.setFont(font)
+        self.sysCtrl_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+        self.sysCtrl_comboBox.setFrame(True)
+
+        self.gridLayout_19.addWidget(self.sysCtrl_comboBox, 1, 0, 1, 1)
+
+        self.frame_8 = QFrame(self.frame_11)
+        self.frame_8.setObjectName(u"frame_8")
+        self.frame_8.setMaximumSize(QSize(220, 16777215))
+        self.frame_8.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_8.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_37 = QGridLayout(self.frame_8)
+        self.gridLayout_37.setObjectName(u"gridLayout_37")
+        self.gridLayout_37.setHorizontalSpacing(5)
+        self.gridLayout_37.setVerticalSpacing(0)
+        self.gridLayout_37.setContentsMargins(0, 0, 0, 0)
+        self.sysCtrl_on_p = QPushButton(self.frame_8)
+        self.sysCtrl_on_p.setObjectName(u"sysCtrl_on_p")
+        sizePolicy.setHeightForWidth(self.sysCtrl_on_p.sizePolicy().hasHeightForWidth())
+        self.sysCtrl_on_p.setSizePolicy(sizePolicy)
+        self.sysCtrl_on_p.setMinimumSize(QSize(0, 0))
+        self.sysCtrl_on_p.setMaximumSize(QSize(70, 40))
+        self.sysCtrl_on_p.setFont(font)
+        self.sysCtrl_on_p.setMouseTracking(True)
+        self.sysCtrl_on_p.setStyleSheet(u"/* ON Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;\n"
+"	\n"
+"    background-color: #37918d; /*green */\n"
+"    color: #ffffff; /*font color*/\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ON Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* Gray */\n"
+"    color: white;\n"
+"    border: 0px solid #1B5E20;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"/* ON Buttons - HOVER */\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #2c7571; /* darker green */\n"
+"    color: white;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker green */\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #1B5E20;\n"
+"	border-radius: 5px;\n"
+"    padding-bottom: 2px;\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"")
+        self.sysCtrl_on_p.setCheckable(True)
+        self.sysCtrl_on_p.setAutoExclusive(True)
+
+        self.gridLayout_37.addWidget(self.sysCtrl_on_p, 0, 0, 1, 1)
+
+        self.sysCtrl_off_p = QPushButton(self.frame_8)
+        self.sysCtrl_off_p.setObjectName(u"sysCtrl_off_p")
+        sizePolicy.setHeightForWidth(self.sysCtrl_off_p.sizePolicy().hasHeightForWidth())
+        self.sysCtrl_off_p.setSizePolicy(sizePolicy)
+        self.sysCtrl_off_p.setMinimumSize(QSize(0, 0))
+        self.sysCtrl_off_p.setMaximumSize(QSize(70, 40))
+        self.sysCtrl_off_p.setFont(font)
+        self.sysCtrl_off_p.setStyleSheet(u"/* OFF Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"    background-color: #f90000; /* red */\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;\n"
+"	\n"
+"    color: #ffffff;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"/* OFF Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* gray */\n"
+"    color: white;\n"
+"    border: 0px solid #B71C1C;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ----- OFF BUTTONS ----- */\n"
+"QPushButton:hover {\n"
+"    background-color: #ab0000; /* dark red */\n"
+"    color: white;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:checked:hover {\n"
+"    background-color: #878787; /* Darker red */\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B71C1C;\n"
+"	border-radius: 5px;\n"
+"    padding-bottom: 2px;\n"
+"\n"
+"\n"
+"}")
+        self.sysCtrl_off_p.setCheckable(True)
+        self.sysCtrl_off_p.setAutoExclusive(True)
+
+        self.gridLayout_37.addWidget(self.sysCtrl_off_p, 0, 1, 1, 1)
+
+
+        self.gridLayout_19.addWidget(self.frame_8, 0, 0, 1, 1)
+
+        self.param_text_lineEdit = QLineEdit(self.frame_11)
+        self.param_text_lineEdit.setObjectName(u"param_text_lineEdit")
+        sizePolicy.setHeightForWidth(self.param_text_lineEdit.sizePolicy().hasHeightForWidth())
+        self.param_text_lineEdit.setSizePolicy(sizePolicy)
+        self.param_text_lineEdit.setMinimumSize(QSize(0, 0))
+        self.param_text_lineEdit.setMaximumSize(QSize(120, 54))
+        self.param_text_lineEdit.setFont(font)
+        self.param_text_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 17px;\n"
+"	background-color: #fdfdfd\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.gridLayout_19.addWidget(self.param_text_lineEdit, 2, 0, 1, 1)
+
+
+        self.gridLayout_30.addWidget(self.frame_11, 0, 0, 1, 1, Qt.AlignmentFlag.AlignLeft)
+
+        self.frame_2 = QFrame(self.frame_16)
+        self.frame_2.setObjectName(u"frame_2")
+        sizePolicy.setHeightForWidth(self.frame_2.sizePolicy().hasHeightForWidth())
+        self.frame_2.setSizePolicy(sizePolicy)
+        self.frame_2.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_2.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_2.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_21 = QGridLayout(self.frame_2)
+        self.gridLayout_21.setObjectName(u"gridLayout_21")
+        self.frame_14 = QFrame(self.frame_2)
+        self.frame_14.setObjectName(u"frame_14")
+        self.frame_14.setMaximumSize(QSize(220, 16777215))
+        self.frame_14.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_14.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_29 = QGridLayout(self.frame_14)
+        self.gridLayout_29.setObjectName(u"gridLayout_29")
+        self.gridLayout_29.setContentsMargins(0, 0, 0, 0)
+        self.label_23 = QLabel(self.frame_14)
+        self.label_23.setObjectName(u"label_23")
+        self.label_23.setFont(font)
+        self.label_23.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 16px;")
+
+        self.gridLayout_29.addWidget(self.label_23, 0, 0, 1, 1)
+
+
+        self.gridLayout_21.addWidget(self.frame_14, 0, 0, 1, 1)
+
+        self.frame_17 = QFrame(self.frame_2)
+        self.frame_17.setObjectName(u"frame_17")
+        sizePolicy.setHeightForWidth(self.frame_17.sizePolicy().hasHeightForWidth())
+        self.frame_17.setSizePolicy(sizePolicy)
+        self.frame_17.setMaximumSize(QSize(230, 45))
+        self.frame_17.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_17.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_23 = QGridLayout(self.frame_17)
+        self.gridLayout_23.setObjectName(u"gridLayout_23")
+        self.gridLayout_23.setHorizontalSpacing(0)
+        self.gridLayout_23.setContentsMargins(0, 0, 0, 0)
+        self.function_comboBox = QComboBox(self.frame_17)
+        self.function_comboBox.addItem("")
+        self.function_comboBox.addItem("")
+        self.function_comboBox.addItem("")
+        self.function_comboBox.setObjectName(u"function_comboBox")
+        sizePolicy.setHeightForWidth(self.function_comboBox.sizePolicy().hasHeightForWidth())
+        self.function_comboBox.setSizePolicy(sizePolicy)
+        self.function_comboBox.setMinimumSize(QSize(0, 0))
+        self.function_comboBox.setMaximumSize(QSize(320, 16777215))
+        self.function_comboBox.setFont(font)
+        self.function_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.gridLayout_23.addWidget(self.function_comboBox, 0, 0, 1, 1, Qt.AlignmentFlag.AlignLeft)
+
+
+        self.gridLayout_21.addWidget(self.frame_17, 1, 0, 1, 1)
+
+        self.frame_19 = QFrame(self.frame_2)
+        self.frame_19.setObjectName(u"frame_19")
+        sizePolicy6 = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy6.setHorizontalStretch(0)
+        sizePolicy6.setVerticalStretch(0)
+        sizePolicy6.setHeightForWidth(self.frame_19.sizePolicy().hasHeightForWidth())
+        self.frame_19.setSizePolicy(sizePolicy6)
+        self.frame_19.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_19.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_24 = QGridLayout(self.frame_19)
+        self.gridLayout_24.setObjectName(u"gridLayout_24")
+        self.gridLayout_24.setContentsMargins(0, 11, 0, 0)
+        self.calib_comboBox = QComboBox(self.frame_19)
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.addItem("")
+        self.calib_comboBox.setObjectName(u"calib_comboBox")
+        sizePolicy.setHeightForWidth(self.calib_comboBox.sizePolicy().hasHeightForWidth())
+        self.calib_comboBox.setSizePolicy(sizePolicy)
+        self.calib_comboBox.setMaximumSize(QSize(16777215, 16777215))
+        self.calib_comboBox.setFont(font)
+        self.calib_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.gridLayout_24.addWidget(self.calib_comboBox, 0, 0, 1, 1)
+
+        self.calib_point_LineEdit = QLineEdit(self.frame_19)
+        self.calib_point_LineEdit.setObjectName(u"calib_point_LineEdit")
+        sizePolicy.setHeightForWidth(self.calib_point_LineEdit.sizePolicy().hasHeightForWidth())
+        self.calib_point_LineEdit.setSizePolicy(sizePolicy)
+        self.calib_point_LineEdit.setMinimumSize(QSize(0, 19))
+        self.calib_point_LineEdit.setMaximumSize(QSize(80, 40))
+        self.calib_point_LineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 17px;\n"
+"	background-color: #fdfdfd\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.gridLayout_24.addWidget(self.calib_point_LineEdit, 0, 1, 1, 1)
+
+
+        self.gridLayout_21.addWidget(self.frame_19, 2, 0, 1, 1)
+
+
+        self.gridLayout_30.addWidget(self.frame_2, 1, 0, 1, 1, Qt.AlignmentFlag.AlignLeft)
+
+        self.verticalSpacer_4 = QSpacerItem(20, 10, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+
+        self.gridLayout_30.addItem(self.verticalSpacer_4, 3, 0, 1, 1)
+
+
+        self.gridLayout_15.addWidget(self.frame_16, 0, 1, 1, 1)
+
+
+        self.gridLayout_13.addWidget(self.groupBox_2, 0, 0, 1, 1)
+
+
+        self.horizontalLayout_7.addWidget(self.frame)
+
+
+        self.gridLayout_6.addWidget(self.Browser_wid, 0, 3, 2, 2)
+
+        self.Img_wid = QWidget(self.system_tab)
+        self.Img_wid.setObjectName(u"Img_wid")
+        sizePolicy.setHeightForWidth(self.Img_wid.sizePolicy().hasHeightForWidth())
+        self.Img_wid.setSizePolicy(sizePolicy)
+        self.Img_wid.setMaximumSize(QSize(16777215, 16777215))
+        self.Img_wid.setSizeIncrement(QSize(-1, 0))
+        self.vbc_lbl = QLabel(self.Img_wid)
+        self.vbc_lbl.setObjectName(u"vbc_lbl")
+        self.vbc_lbl.setGeometry(QRect(88, 237, 89, 25))
+        self.vbc_lbl.setFont(font)
+        self.vbc_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vbc_lbl.setScaledContents(True)
+        self.iload_lbl = QLabel(self.Img_wid)
+        self.iload_lbl.setObjectName(u"iload_lbl")
+        self.iload_lbl.setGeometry(QRect(664, 72, 85, 25))
+        self.iload_lbl.setFont(font)
+        self.iload_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.iload_lbl.setScaledContents(True)
+        self.vload_lbl = QLabel(self.Img_wid)
+        self.vload_lbl.setObjectName(u"vload_lbl")
+        self.vload_lbl.setGeometry(QRect(665, 42, 85, 25))
+        self.vload_lbl.setFont(font)
+        self.vload_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vload_lbl.setScaledContents(True)
+        self.itotal1_lbl = QLabel(self.Img_wid)
+        self.itotal1_lbl.setObjectName(u"itotal1_lbl")
+        self.itotal1_lbl.setGeometry(QRect(368, 129, 69, 25))
+        self.itotal1_lbl.setFont(font)
+        self.itotal1_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.itotal1_lbl.setScaledContents(True)
+        self.vab_lbl = QLabel(self.Img_wid)
+        self.vab_lbl.setObjectName(u"vab_lbl")
+        self.vab_lbl.setGeometry(QRect(87, 192, 61, 25))
+        self.vab_lbl.setFont(font)
+        self.vab_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vab_lbl.setScaledContents(True)
+        self.vca_lbl = QLabel(self.Img_wid)
+        self.vca_lbl.setObjectName(u"vca_lbl")
+        self.vca_lbl.setGeometry(QRect(88, 282, 85, 25))
+        self.vca_lbl.setFont(font)
+        self.vca_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vca_lbl.setScaledContents(True)
+        self.vrec_lbl = QLabel(self.Img_wid)
+        self.vrec_lbl.setObjectName(u"vrec_lbl")
+        self.vrec_lbl.setGeometry(QRect(366, 72, 65, 25))
+        self.vrec_lbl.setFont(font)
+        self.vrec_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vrec_lbl.setScaledContents(True)
+        self.ibat_lbl = QLabel(self.Img_wid)
+        self.ibat_lbl.setObjectName(u"ibat_lbl")
+        self.ibat_lbl.setGeometry(QRect(568, 201, 85, 25))
+        self.ibat_lbl.setFont(font)
+        self.ibat_lbl.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.gridLayout_5 = QGridLayout(self.Img_wid)
+        self.gridLayout_5.setObjectName(u"gridLayout_5")
+        self.sys_img = QLabel(self.Img_wid)
+        self.sys_img.setObjectName(u"sys_img")
+        sizePolicy.setHeightForWidth(self.sys_img.sizePolicy().hasHeightForWidth())
+        self.sys_img.setSizePolicy(sizePolicy)
+        self.sys_img.setMinimumSize(QSize(0, 0))
+        self.sys_img.setMaximumSize(QSize(16777215, 16777215))
+        self.sys_img.setPixmap(QPixmap(u":/resources/Capture2.JPG"))
+        self.sys_img.setScaledContents(True)
+
+        self.gridLayout_5.addWidget(self.sys_img, 0, 0, 1, 1)
+
+        self.sys_img.raise_()
+        self.ibat_lbl.raise_()
+        self.itotal1_lbl.raise_()
+        self.vload_lbl.raise_()
+        self.vab_lbl.raise_()
+        self.vca_lbl.raise_()
+        self.vrec_lbl.raise_()
+        self.iload_lbl.raise_()
+        self.vbc_lbl.raise_()
+
+        self.gridLayout_6.addWidget(self.Img_wid, 1, 0, 2, 3)
+
+        self.CtrlPnl_wid = QWidget(self.system_tab)
+        self.CtrlPnl_wid.setObjectName(u"CtrlPnl_wid")
+        sizePolicy.setHeightForWidth(self.CtrlPnl_wid.sizePolicy().hasHeightForWidth())
+        self.CtrlPnl_wid.setSizePolicy(sizePolicy)
+        self.gridLayout_39 = QGridLayout(self.CtrlPnl_wid)
+        self.gridLayout_39.setObjectName(u"gridLayout_39")
+        self.groupBox = QGroupBox(self.CtrlPnl_wid)
+        self.groupBox.setObjectName(u"groupBox")
+        sizePolicy7 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Preferred)
+        sizePolicy7.setHorizontalStretch(0)
+        sizePolicy7.setVerticalStretch(0)
+        sizePolicy7.setHeightForWidth(self.groupBox.sizePolicy().hasHeightForWidth())
+        self.groupBox.setSizePolicy(sizePolicy7)
+        self.groupBox.setMaximumSize(QSize(16777215, 16777215))
+        self.groupBox.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+        self.gridLayout_16 = QGridLayout(self.groupBox)
+        self.gridLayout_16.setSpacing(0)
+        self.gridLayout_16.setObjectName(u"gridLayout_16")
+        self.gridLayout_16.setContentsMargins(0, 0, 0, 0)
+        self.frame_35 = QFrame(self.groupBox)
+        self.frame_35.setObjectName(u"frame_35")
+        sizePolicy7.setHeightForWidth(self.frame_35.sizePolicy().hasHeightForWidth())
+        self.frame_35.setSizePolicy(sizePolicy7)
+        self.frame_35.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_35.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_14 = QGridLayout(self.frame_35)
+        self.gridLayout_14.setSpacing(0)
+        self.gridLayout_14.setObjectName(u"gridLayout_14")
+        self.gridLayout_14.setContentsMargins(0, 0, 0, 0)
+        self.flag_frame = QFrame(self.frame_35)
+        self.flag_frame.setObjectName(u"flag_frame")
+        self.flag_frame.setMaximumSize(QSize(16777215, 150))
+        self.flag_frame.setFrameShape(QFrame.Shape.StyledPanel)
+        self.flag_frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_22 = QVBoxLayout(self.flag_frame)
+        self.verticalLayout_22.setSpacing(0)
+        self.verticalLayout_22.setObjectName(u"verticalLayout_22")
+        self.verticalLayout_22.setContentsMargins(0, 0, 0, 6)
+        self.frame_44 = QFrame(self.flag_frame)
+        self.frame_44.setObjectName(u"frame_44")
+        self.frame_44.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_44.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_44.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_23 = QVBoxLayout(self.frame_44)
+        self.verticalLayout_23.setSpacing(0)
+        self.verticalLayout_23.setObjectName(u"verticalLayout_23")
+        self.verticalLayout_23.setContentsMargins(0, 0, -1, 0)
+        self.label_11 = QLabel(self.frame_44)
+        self.label_11.setObjectName(u"label_11")
+        sizePolicy7.setHeightForWidth(self.label_11.sizePolicy().hasHeightForWidth())
+        self.label_11.setSizePolicy(sizePolicy7)
+        self.label_11.setFont(font)
+        self.label_11.setStyleSheet(u"  padding-left: 2px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 18px;\n"
+"	")
+
+        self.verticalLayout_23.addWidget(self.label_11)
+
+
+        self.verticalLayout_22.addWidget(self.frame_44)
+
+        self.flag_textBrowser = QTextBrowser(self.flag_frame)
+        self.flag_textBrowser.setObjectName(u"flag_textBrowser")
+        self.flag_textBrowser.setEnabled(True)
+        sizePolicy.setHeightForWidth(self.flag_textBrowser.sizePolicy().hasHeightForWidth())
+        self.flag_textBrowser.setSizePolicy(sizePolicy)
+        self.flag_textBrowser.setMaximumSize(QSize(16777215, 16777215))
+        font1 = QFont()
+        font1.setFamilies([u"Segoe UI"])
+        font1.setWeight(QFont.DemiBold)
+        self.flag_textBrowser.setFont(font1)
+        self.flag_textBrowser.setStyleSheet(u"\n"
+"\n"
+"QTextBrowser{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	font-family :\"Segoe UI\";\n"
+"	font-weight: 600;\n"
+"	font-size: 17px;\n"
+"	background-color: #f1f1f1;\n"
+"\n"
+"\n"
+"\n"
+"}\n"
+"QTextBrowser:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QTextBrowser:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.flag_textBrowser.setVerticalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+        self.flag_textBrowser.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+
+        self.verticalLayout_22.addWidget(self.flag_textBrowser)
+
+
+        self.gridLayout_14.addWidget(self.flag_frame, 1, 0, 1, 1)
+
+        self.frame_7 = QFrame(self.frame_35)
+        self.frame_7.setObjectName(u"frame_7")
+        sizePolicy.setHeightForWidth(self.frame_7.sizePolicy().hasHeightForWidth())
+        self.frame_7.setSizePolicy(sizePolicy)
+        self.frame_7.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_7.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_3 = QGridLayout(self.frame_7)
+        self.gridLayout_3.setObjectName(u"gridLayout_3")
+        self.gridLayout_3.setHorizontalSpacing(9)
+        self.gridLayout_3.setVerticalSpacing(14)
+        self.freq_frame = QFrame(self.frame_7)
+        self.freq_frame.setObjectName(u"freq_frame")
+        sizePolicy.setHeightForWidth(self.freq_frame.sizePolicy().hasHeightForWidth())
+        self.freq_frame.setSizePolicy(sizePolicy)
+        self.freq_frame.setFrameShape(QFrame.Shape.StyledPanel)
+        self.freq_frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_34 = QGridLayout(self.freq_frame)
+        self.gridLayout_34.setObjectName(u"gridLayout_34")
+        self.gridLayout_34.setVerticalSpacing(0)
+        self.gridLayout_34.setContentsMargins(0, 0, 0, 0)
+        self.frame_32 = QFrame(self.freq_frame)
+        self.frame_32.setObjectName(u"frame_32")
+        self.frame_32.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_32.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_2 = QGridLayout(self.frame_32)
+        self.gridLayout_2.setSpacing(0)
+        self.gridLayout_2.setObjectName(u"gridLayout_2")
+        self.gridLayout_2.setContentsMargins(0, 0, 0, 0)
+        self.label_18 = QLabel(self.frame_32)
+        self.label_18.setObjectName(u"label_18")
+        sizePolicy.setHeightForWidth(self.label_18.sizePolicy().hasHeightForWidth())
+        self.label_18.setSizePolicy(sizePolicy)
+        self.label_18.setMaximumSize(QSize(16777215, 16777215))
+        self.label_18.setFont(font)
+        self.label_18.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+
+        self.gridLayout_2.addWidget(self.label_18, 0, 0, 1, 1)
+
+
+        self.gridLayout_34.addWidget(self.frame_32, 0, 0, 1, 1)
+
+        self.freq_lineEdit = QLineEdit(self.freq_frame)
+        self.freq_lineEdit.setObjectName(u"freq_lineEdit")
+        self.freq_lineEdit.setEnabled(False)
+        sizePolicy.setHeightForWidth(self.freq_lineEdit.sizePolicy().hasHeightForWidth())
+        self.freq_lineEdit.setSizePolicy(sizePolicy)
+        self.freq_lineEdit.setMinimumSize(QSize(0, 0))
+        self.freq_lineEdit.setMaximumSize(QSize(16777215, 16777215))
+        self.freq_lineEdit.setFont(font1)
+        self.freq_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family: \"Segoe UI\";\n"
+"font-weight: 600;\n"
+"font-size: 17px;\n"
+"background-color: #f1f1f1;\n"
+"\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.freq_lineEdit.setReadOnly(True)
+
+        self.gridLayout_34.addWidget(self.freq_lineEdit, 1, 0, 1, 1)
+
+        self.gridLayout_34.setRowStretch(0, 1)
+        self.gridLayout_34.setRowStretch(1, 2)
+
+        self.gridLayout_3.addWidget(self.freq_frame, 1, 0, 1, 1)
+
+        self.state_frame = QFrame(self.frame_7)
+        self.state_frame.setObjectName(u"state_frame")
+        sizePolicy.setHeightForWidth(self.state_frame.sizePolicy().hasHeightForWidth())
+        self.state_frame.setSizePolicy(sizePolicy)
+        self.state_frame.setFrameShape(QFrame.Shape.NoFrame)
+        self.state_frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_33 = QGridLayout(self.state_frame)
+        self.gridLayout_33.setObjectName(u"gridLayout_33")
+        self.gridLayout_33.setVerticalSpacing(0)
+        self.gridLayout_33.setContentsMargins(0, 0, 0, 0)
+        self.frame_43 = QFrame(self.state_frame)
+        self.frame_43.setObjectName(u"frame_43")
+        self.frame_43.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_43.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_21 = QVBoxLayout(self.frame_43)
+        self.verticalLayout_21.setObjectName(u"verticalLayout_21")
+        self.verticalLayout_21.setContentsMargins(0, 0, 0, 0)
+        self.label_20 = QLabel(self.frame_43)
+        self.label_20.setObjectName(u"label_20")
+        sizePolicy.setHeightForWidth(self.label_20.sizePolicy().hasHeightForWidth())
+        self.label_20.setSizePolicy(sizePolicy)
+        self.label_20.setMaximumSize(QSize(16777215, 25))
+        self.label_20.setFont(font)
+        self.label_20.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+
+        self.verticalLayout_21.addWidget(self.label_20)
+
+        self.state_lineEdit = QLineEdit(self.frame_43)
+        self.state_lineEdit.setObjectName(u"state_lineEdit")
+        self.state_lineEdit.setEnabled(False)
+        sizePolicy.setHeightForWidth(self.state_lineEdit.sizePolicy().hasHeightForWidth())
+        self.state_lineEdit.setSizePolicy(sizePolicy)
+        self.state_lineEdit.setMinimumSize(QSize(0, 0))
+        self.state_lineEdit.setMaximumSize(QSize(16777215, 16777215))
+        self.state_lineEdit.setFont(font1)
+        self.state_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family: \"Segoe UI\";\n"
+"font-weight: 600;\n"
+"font-size: 17px;\n"
+"background-color: #f1f1f1;\n"
+"\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.state_lineEdit.setReadOnly(True)
+
+        self.verticalLayout_21.addWidget(self.state_lineEdit)
+
+
+        self.gridLayout_33.addWidget(self.frame_43, 0, 0, 1, 1)
+
+        self.gridLayout_33.setRowStretch(0, 1)
+
+        self.gridLayout_3.addWidget(self.state_frame, 0, 1, 1, 1)
+
+        self.alphaIn_frame = QFrame(self.frame_7)
+        self.alphaIn_frame.setObjectName(u"alphaIn_frame")
+        self.alphaIn_frame.setFrameShape(QFrame.Shape.StyledPanel)
+        self.alphaIn_frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_35 = QGridLayout(self.alphaIn_frame)
+        self.gridLayout_35.setObjectName(u"gridLayout_35")
+        self.gridLayout_35.setVerticalSpacing(0)
+        self.gridLayout_35.setContentsMargins(0, 0, 0, 0)
+        self.frame_21 = QFrame(self.alphaIn_frame)
+        self.frame_21.setObjectName(u"frame_21")
+        self.frame_21.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_21.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_10 = QGridLayout(self.frame_21)
+        self.gridLayout_10.setSpacing(0)
+        self.gridLayout_10.setObjectName(u"gridLayout_10")
+        self.gridLayout_10.setContentsMargins(0, 0, 0, 0)
+        self.label_19 = QLabel(self.frame_21)
+        self.label_19.setObjectName(u"label_19")
+        sizePolicy.setHeightForWidth(self.label_19.sizePolicy().hasHeightForWidth())
+        self.label_19.setSizePolicy(sizePolicy)
+        self.label_19.setMaximumSize(QSize(16777215, 16777215))
+        self.label_19.setFont(font)
+        self.label_19.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+
+        self.gridLayout_10.addWidget(self.label_19, 0, 0, 1, 1)
+
+
+        self.gridLayout_35.addWidget(self.frame_21, 0, 0, 1, 1)
+
+        self.alpha_Input_LineEdit = QLineEdit(self.alphaIn_frame)
+        self.alpha_Input_LineEdit.setObjectName(u"alpha_Input_LineEdit")
+        sizePolicy.setHeightForWidth(self.alpha_Input_LineEdit.sizePolicy().hasHeightForWidth())
+        self.alpha_Input_LineEdit.setSizePolicy(sizePolicy)
+        self.alpha_Input_LineEdit.setMinimumSize(QSize(0, 0))
+        self.alpha_Input_LineEdit.setMaximumSize(QSize(16777215, 16777215))
+        self.alpha_Input_LineEdit.setSizeIncrement(QSize(0, 0))
+        self.alpha_Input_LineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family: \"Segoe UI\";\n"
+"font-weight: 600;\n"
+"font-size: 17px;\n"
+"background-color: #f1f1f1;\n"
+"\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.gridLayout_35.addWidget(self.alpha_Input_LineEdit, 1, 0, 1, 1)
+
+        self.gridLayout_35.setRowStretch(0, 1)
+        self.gridLayout_35.setRowStretch(1, 2)
+
+        self.gridLayout_3.addWidget(self.alphaIn_frame, 1, 1, 1, 1)
+
+        self.alfa_frame = QFrame(self.frame_7)
+        self.alfa_frame.setObjectName(u"alfa_frame")
+        sizePolicy.setHeightForWidth(self.alfa_frame.sizePolicy().hasHeightForWidth())
+        self.alfa_frame.setSizePolicy(sizePolicy)
+        self.alfa_frame.setFrameShape(QFrame.Shape.StyledPanel)
+        self.alfa_frame.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_32 = QGridLayout(self.alfa_frame)
+        self.gridLayout_32.setObjectName(u"gridLayout_32")
+        self.gridLayout_32.setVerticalSpacing(0)
+        self.gridLayout_32.setContentsMargins(0, 0, 0, 0)
+        self.frame_37 = QFrame(self.alfa_frame)
+        self.frame_37.setObjectName(u"frame_37")
+        self.frame_37.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_37.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_19 = QVBoxLayout(self.frame_37)
+        self.verticalLayout_19.setObjectName(u"verticalLayout_19")
+        self.verticalLayout_19.setContentsMargins(0, 0, 0, 0)
+        self.label_17 = QLabel(self.frame_37)
+        self.label_17.setObjectName(u"label_17")
+        sizePolicy.setHeightForWidth(self.label_17.sizePolicy().hasHeightForWidth())
+        self.label_17.setSizePolicy(sizePolicy)
+        self.label_17.setMaximumSize(QSize(16777215, 16777215))
+        self.label_17.setFont(font)
+        self.label_17.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+
+        self.verticalLayout_19.addWidget(self.label_17)
+
+
+        self.gridLayout_32.addWidget(self.frame_37, 0, 0, 1, 1)
+
+        self.alfa_lineEdit = QLineEdit(self.alfa_frame)
+        self.alfa_lineEdit.setObjectName(u"alfa_lineEdit")
+        self.alfa_lineEdit.setEnabled(False)
+        sizePolicy.setHeightForWidth(self.alfa_lineEdit.sizePolicy().hasHeightForWidth())
+        self.alfa_lineEdit.setSizePolicy(sizePolicy)
+        self.alfa_lineEdit.setMinimumSize(QSize(0, 0))
+        self.alfa_lineEdit.setMaximumSize(QSize(16777215, 16777215))
+        self.alfa_lineEdit.setFont(font1)
+        self.alfa_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"font-family: \"Segoe UI\";\n"
+"font-weight: 600;\n"
+"font-size: 17px;\n"
+"background-color: #f1f1f1;\n"
+"\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.alfa_lineEdit.setReadOnly(True)
+
+        self.gridLayout_32.addWidget(self.alfa_lineEdit, 1, 0, 1, 1)
+
+        self.gridLayout_32.setRowStretch(0, 1)
+        self.gridLayout_32.setRowStretch(1, 2)
+
+        self.gridLayout_3.addWidget(self.alfa_frame, 0, 0, 1, 1)
+
+        self.gridLayout_3.setColumnStretch(0, 1)
+        self.gridLayout_3.setColumnStretch(1, 2)
+
+        self.gridLayout_14.addWidget(self.frame_7, 0, 0, 1, 1)
+
+        self.gridLayout_14.setRowStretch(0, 2)
+        self.gridLayout_14.setRowStretch(1, 1)
+        self.gridLayout_14.setRowMinimumHeight(0, 2)
+        self.gridLayout_14.setRowMinimumHeight(1, 1)
+
+        self.gridLayout_16.addWidget(self.frame_35, 0, 0, 1, 1)
+
+
+        self.gridLayout_39.addWidget(self.groupBox, 0, 2, 1, 1)
+
+        self.Rec_groupBox = QGroupBox(self.CtrlPnl_wid)
+        self.Rec_groupBox.setObjectName(u"Rec_groupBox")
+        sizePolicy.setHeightForWidth(self.Rec_groupBox.sizePolicy().hasHeightForWidth())
+        self.Rec_groupBox.setSizePolicy(sizePolicy)
+        self.Rec_groupBox.setMaximumSize(QSize(258, 16777215))
+        self.Rec_groupBox.setFont(font)
+        self.Rec_groupBox.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+        self.gridLayout_8 = QGridLayout(self.Rec_groupBox)
+        self.gridLayout_8.setObjectName(u"gridLayout_8")
+        self.frame_20 = QFrame(self.Rec_groupBox)
+        self.frame_20.setObjectName(u"frame_20")
+        self.frame_20.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_20.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_9 = QVBoxLayout(self.frame_20)
+        self.verticalLayout_9.setObjectName(u"verticalLayout_9")
+        self.verticalLayout_9.setContentsMargins(0, 0, 0, 0)
+        self.frame_30 = QFrame(self.frame_20)
+        self.frame_30.setObjectName(u"frame_30")
+        self.frame_30.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_30.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_11 = QVBoxLayout(self.frame_30)
+        self.verticalLayout_11.setSpacing(0)
+        self.verticalLayout_11.setObjectName(u"verticalLayout_11")
+        self.verticalLayout_11.setContentsMargins(0, 0, 0, 0)
+        self.warning_label = QLabel(self.frame_30)
+        self.warning_label.setObjectName(u"warning_label")
+        self.warning_label.setFont(font)
+        self.warning_label.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+        self.warning_label.setInputMethodHints(Qt.InputMethodHint.ImhNone)
+        self.warning_label.setWordWrap(False)
+        self.warning_label.setMargin(1)
+        self.warning_label.setTextInteractionFlags(Qt.TextInteractionFlag.NoTextInteraction)
+
+        self.verticalLayout_11.addWidget(self.warning_label)
+
+        self.warning_textBrowser = QTextBrowser(self.frame_30)
+        self.warning_textBrowser.setObjectName(u"warning_textBrowser")
+        self.warning_textBrowser.setMaximumSize(QSize(200, 16777215))
+        self.warning_textBrowser.setFont(font1)
+        self.warning_textBrowser.setStyleSheet(u"\n"
+"\n"
+"QTextBrowser{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	font-family: \"Segoe UI\";\n"
+"	font-weight: 600;\n"
+"	font-size: 17px;\n"
+"	background-color: #f1f1f1;\n"
+"\n"
+"\n"
+"}\n"
+"QTextBrowser:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QTextBrowser:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.warning_textBrowser.setVerticalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+        self.warning_textBrowser.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+
+        self.verticalLayout_11.addWidget(self.warning_textBrowser)
+
+
+        self.verticalLayout_9.addWidget(self.frame_30)
+
+        self.frame_31 = QFrame(self.frame_20)
+        self.frame_31.setObjectName(u"frame_31")
+        self.frame_31.setMaximumSize(QSize(200, 16777215))
+        self.frame_31.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_31.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_15 = QVBoxLayout(self.frame_31)
+        self.verticalLayout_15.setSpacing(0)
+        self.verticalLayout_15.setObjectName(u"verticalLayout_15")
+        self.verticalLayout_15.setContentsMargins(0, 0, 0, 0)
+        self.label_14 = QLabel(self.frame_31)
+        self.label_14.setObjectName(u"label_14")
+        sizePolicy6.setHeightForWidth(self.label_14.sizePolicy().hasHeightForWidth())
+        self.label_14.setSizePolicy(sizePolicy6)
+        self.label_14.setFont(font)
+        self.label_14.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"	")
+
+        self.verticalLayout_15.addWidget(self.label_14)
+
+        self.switch_textEdit = QTextEdit(self.frame_31)
+        self.switch_textEdit.setObjectName(u"switch_textEdit")
+        self.switch_textEdit.setStyleSheet(u"\n"
+"\n"
+"QTextEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	font-family: \"Segoe UI\";\n"
+"font-weight: 600;\n"
+"font-size: 17px;\n"
+"background-color: #f1f1f1;\n"
+"\n"
+"\n"
+"\n"
+"}\n"
+"QTextEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QTextEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+        self.switch_textEdit.setUndoRedoEnabled(False)
+        self.switch_textEdit.setReadOnly(True)
+
+        self.verticalLayout_15.addWidget(self.switch_textEdit)
+
+
+        self.verticalLayout_9.addWidget(self.frame_31)
+
+
+        self.gridLayout_8.addWidget(self.frame_20, 0, 0, 1, 1)
+
+
+        self.gridLayout_39.addWidget(self.Rec_groupBox, 0, 0, 1, 1)
+
+
+        self.gridLayout_6.addWidget(self.CtrlPnl_wid, 2, 4, 2, 1)
+
+        self.Received_wid = QWidget(self.system_tab)
+        self.Received_wid.setObjectName(u"Received_wid")
+        sizePolicy4.setHeightForWidth(self.Received_wid.sizePolicy().hasHeightForWidth())
+        self.Received_wid.setSizePolicy(sizePolicy4)
+        self.Received_wid.setMaximumSize(QSize(16777215, 16777215))
+        self.gridLayout_17 = QGridLayout(self.Received_wid)
+        self.gridLayout_17.setSpacing(0)
+        self.gridLayout_17.setObjectName(u"gridLayout_17")
+        self.gridLayout_17.setContentsMargins(0, 0, 0, 0)
+        self.frame_6 = QFrame(self.Received_wid)
+        self.frame_6.setObjectName(u"frame_6")
+        sizePolicy.setHeightForWidth(self.frame_6.sizePolicy().hasHeightForWidth())
+        self.frame_6.setSizePolicy(sizePolicy)
+        self.frame_6.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_6.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_6.setFrameShadow(QFrame.Shadow.Plain)
+        self.verticalLayout_2 = QVBoxLayout(self.frame_6)
+        self.verticalLayout_2.setObjectName(u"verticalLayout_2")
+        self.frame_9 = QFrame(self.frame_6)
+        self.frame_9.setObjectName(u"frame_9")
+        self.frame_9.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_9.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_4 = QHBoxLayout(self.frame_9)
+        self.horizontalLayout_4.setSpacing(0)
+        self.horizontalLayout_4.setObjectName(u"horizontalLayout_4")
+        self.horizontalLayout_4.setContentsMargins(8, 0, 10, 0)
+        self.label_12 = QLabel(self.frame_9)
+        self.label_12.setObjectName(u"label_12")
+        self.label_12.setFont(font)
+        self.label_12.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 17px;")
+
+        self.horizontalLayout_4.addWidget(self.label_12)
+
+        self.horizontalSpacer_2 = QSpacerItem(300, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_4.addItem(self.horizontalSpacer_2)
+
+        self.clear_p = QPushButton(self.frame_9)
+        self.clear_p.setObjectName(u"clear_p")
+        sizePolicy.setHeightForWidth(self.clear_p.sizePolicy().hasHeightForWidth())
+        self.clear_p.setSizePolicy(sizePolicy)
+        self.clear_p.setMaximumSize(QSize(80, 16777215))
+        self.clear_p.setStyleSheet(u"/* ON Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;\n"
+"	\n"
+"    background-color: #0B1D51; /*green */\n"
+"    color: #FFE3A9; /*font color*/\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ON Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #725CAD; /* Gray */\n"
+"    color: #FFE3A9;\n"
+"    border: 0px solid #1B5E20;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"/* ON Buttons - HOVER */\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #173258; /* darker green */\n"
+"    color: #FFE3A9;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B8CFCE;\n"
+"	border-radius: 5px;\n"
+"    padding-bottom: 2px;\n"
+" color: #0B1D51; /*font color*/\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"")
+
+        self.horizontalLayout_4.addWidget(self.clear_p)
+
+
+        self.verticalLayout_2.addWidget(self.frame_9)
+
+        self.rec_textBrowser = QTextBrowser(self.frame_6)
+        self.rec_textBrowser.setObjectName(u"rec_textBrowser")
+        sizePolicy.setHeightForWidth(self.rec_textBrowser.sizePolicy().hasHeightForWidth())
+        self.rec_textBrowser.setSizePolicy(sizePolicy)
+        font2 = QFont()
+        font2.setFamilies([u"Roboto"])
+        self.rec_textBrowser.setFont(font2)
+        self.rec_textBrowser.setStyleSheet(u"\n"
+"\n"
+"QTextBrowser{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #f1f1f1\n"
+"}\n"
+"QTextBrowser:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QTextBrowser:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.verticalLayout_2.addWidget(self.rec_textBrowser)
+
+        self.frame_10 = QFrame(self.frame_6)
+        self.frame_10.setObjectName(u"frame_10")
+        self.frame_10.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_10.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_10 = QHBoxLayout(self.frame_10)
+        self.horizontalLayout_10.setObjectName(u"horizontalLayout_10")
+        self.horizontalLayout_10.setContentsMargins(0, 0, 0, 0)
+        self.send_lineEdit = QLineEdit(self.frame_10)
+        self.send_lineEdit.setObjectName(u"send_lineEdit")
+        sizePolicy4.setHeightForWidth(self.send_lineEdit.sizePolicy().hasHeightForWidth())
+        self.send_lineEdit.setSizePolicy(sizePolicy4)
+        self.send_lineEdit.setFont(font2)
+        self.send_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #fdfdfd\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.horizontalLayout_10.addWidget(self.send_lineEdit)
+
+        self.send_p = QPushButton(self.frame_10)
+        self.send_p.setObjectName(u"send_p")
+        sizePolicy.setHeightForWidth(self.send_p.sizePolicy().hasHeightForWidth())
+        self.send_p.setSizePolicy(sizePolicy)
+        self.send_p.setMinimumSize(QSize(90, 30))
+        self.send_p.setMaximumSize(QSize(90, 16777215))
+        self.send_p.setFont(font)
+        self.send_p.setStyleSheet(u"/* ON Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"	border-radius: 10px;\n"
+"    background-color: #2ca99f; /*green */\n"
+"    color: #ffffff; /*font color*/\n"
+"		font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 17px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ON Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* Gray */\n"
+"    color: white;\n"
+"    border: 0px solid #1B5E20;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"/* ON Buttons - HOVER */\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #207e76; /* darker  */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #10413c;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"")
+        icon2 = QIcon()
+        icon2.addFile(u":/resources/send.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.send_p.setIcon(icon2)
+
+        self.horizontalLayout_10.addWidget(self.send_p)
+
+
+        self.verticalLayout_2.addWidget(self.frame_10)
+
+        self.verticalLayout_2.setStretch(0, 1)
+        self.verticalLayout_2.setStretch(1, 2)
+        self.verticalLayout_2.setStretch(2, 1)
+
+        self.gridLayout_17.addWidget(self.frame_6, 0, 0, 1, 1)
+
+
+        self.gridLayout_6.addWidget(self.Received_wid, 3, 0, 1, 3)
+
+        self.widget = QWidget(self.system_tab)
+        self.widget.setObjectName(u"widget")
+        self.gridLayout_36 = QGridLayout(self.widget)
+        self.gridLayout_36.setObjectName(u"gridLayout_36")
+        self.label_7 = QLabel(self.widget)
+        self.label_7.setObjectName(u"label_7")
+        self.label_7.setStyleSheet(u"image: url(:/resources/resources/sigma2.jpg);")
+
+        self.gridLayout_36.addWidget(self.label_7, 0, 0, 1, 1)
+
+
+        self.gridLayout_6.addWidget(self.widget, 0, 2, 1, 1)
+
+        self.gridLayout_6.setRowStretch(1, 2)
+        self.gridLayout_6.setRowStretch(2, 1)
+        self.gridLayout_6.setRowStretch(3, 1)
+        self.gridLayout_6.setColumnStretch(0, 2)
+        self.gridLayout_6.setColumnStretch(2, 2)
+
+        self.gridLayout_7.addLayout(self.gridLayout_6, 0, 0, 1, 1)
+
+        icon3 = QIcon()
+        icon3.addFile(u":/resources/monitor.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.Tabs.addTab(self.system_tab, icon3, "")
+        self.settings_tab = QWidget()
+        self.settings_tab.setObjectName(u"settings_tab")
+        sizePolicy7.setHeightForWidth(self.settings_tab.sizePolicy().hasHeightForWidth())
+        self.settings_tab.setSizePolicy(sizePolicy7)
+        self.settings_tab.setMinimumSize(QSize(0, 0))
+        self.settings_tab.setMaximumSize(QSize(16777215, 16777215))
+        self.settings_tab.setStyleSheet(u"")
+        self.gridLayout = QGridLayout(self.settings_tab)
+        self.gridLayout.setObjectName(u"gridLayout")
+        self.connection_wid_2 = QWidget(self.settings_tab)
+        self.connection_wid_2.setObjectName(u"connection_wid_2")
+        sizePolicy.setHeightForWidth(self.connection_wid_2.sizePolicy().hasHeightForWidth())
+        self.connection_wid_2.setSizePolicy(sizePolicy)
+        self.connection_wid_2.setMaximumSize(QSize(350, 16777215))
+        self.connection_wid_2.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
+        self.connection_wid_2.setAutoFillBackground(False)
+        self.gridLayout_25 = QGridLayout(self.connection_wid_2)
+        self.gridLayout_25.setObjectName(u"gridLayout_25")
+        self.gridLayout_25.setContentsMargins(0, 0, 0, 0)
+        self.frame_29 = QFrame(self.connection_wid_2)
+        self.frame_29.setObjectName(u"frame_29")
+        self.frame_29.setMinimumSize(QSize(0, 157))
+        self.frame_29.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_29.setFrameShadow(QFrame.Shadow.Raised)
+        self.verticalLayout_7 = QVBoxLayout(self.frame_29)
+        self.verticalLayout_7.setObjectName(u"verticalLayout_7")
+        self.verticalLayout_7.setContentsMargins(9, -1, -1, 37)
+        self.frame_33 = QFrame(self.frame_29)
+        self.frame_33.setObjectName(u"frame_33")
+        self.frame_33.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_33.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_26 = QGridLayout(self.frame_33)
+        self.gridLayout_26.setSpacing(0)
+        self.gridLayout_26.setObjectName(u"gridLayout_26")
+        self.gridLayout_26.setContentsMargins(0, 0, 0, 0)
+        self.connect_p_2 = QPushButton(self.frame_33)
+        self.connect_p_2.setObjectName(u"connect_p_2")
+        sizePolicy1.setHeightForWidth(self.connect_p_2.sizePolicy().hasHeightForWidth())
+        self.connect_p_2.setSizePolicy(sizePolicy1)
+        self.connect_p_2.setMinimumSize(QSize(42, 12))
+        self.connect_p_2.setMaximumSize(QSize(16777215, 40))
+        self.connect_p_2.setStyleSheet(u"/* ----- Connect Button Styles ----- */\n"
+"QPushButton#connect_p_2 {\n"
+"    min-width: 40px;\n"
+"    min-height: 10;\n"
+"    border: 1px solid #999999;\n"
+"    border-radius: 10px;\n"
+"    padding: 0px;\n"
+"   font-family: \"Segoe UI\";\n"
+"    font-size: 17px;\n"
+"  	font-weight: bold;\n"
+"}\n"
+"\n"
+"/* Disconnected State (Default) */\n"
+"QPushButton#connect_p_2 {\n"
+"    background-color: #37918d; /* Green */\n"
+"    color: white;\n"
+"    qproperty-icon: url(:/resources/com_2.png);\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect_p_2:hover {\n"
+"    background-color: #2c7571; /* Darker green */\n"
+"}\n"
+"\n"
+"QPushButton#connect_p_2:pressed {\n"
+"    background-color: #2c7571; /* Dark green */\n"
+"\n"
+"}\n"
+"\n"
+"/* Connected State */\n"
+"QPushButton#connect_p_2:checked {\n"
+"    background-color: #F44336; /* Red */\n"
+"    qproperty-icon: url(:/resources/quit.png);\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect_p_2:checked:hover {\n"
+"    background-color: #C62828; /* Darker red */\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton#connect"
+                        "_p_2:checked:pressed {\n"
+"   /* background-color: #B71C1C; /* Dark red */\n"
+" background-color: #37918d;\n"
+"\n"
+"}")
+        icon4 = QIcon()
+        icon4.addFile(u":/resources/com_2.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        icon4.addFile(u":/resources/quit.png", QSize(), QIcon.Mode.Normal, QIcon.State.On)
+        self.connect_p_2.setIcon(icon4)
+        self.connect_p_2.setCheckable(True)
+
+        self.gridLayout_26.addWidget(self.connect_p_2, 0, 0, 1, 1)
+
+
+        self.verticalLayout_7.addWidget(self.frame_33)
+
+        self.frame_34 = QFrame(self.frame_29)
+        self.frame_34.setObjectName(u"frame_34")
+        self.frame_34.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_34.setFrameShadow(QFrame.Shadow.Raised)
+        self.gridLayout_27 = QGridLayout(self.frame_34)
+        self.gridLayout_27.setObjectName(u"gridLayout_27")
+        self.gridLayout_27.setHorizontalSpacing(9)
+        self.gridLayout_27.setVerticalSpacing(0)
+        self.gridLayout_27.setContentsMargins(0, 0, 0, 0)
+        self.baud_comboBox_2 = QComboBox(self.frame_34)
+        self.baud_comboBox_2.setObjectName(u"baud_comboBox_2")
+        sizePolicy2.setHeightForWidth(self.baud_comboBox_2.sizePolicy().hasHeightForWidth())
+        self.baud_comboBox_2.setSizePolicy(sizePolicy2)
+        self.baud_comboBox_2.setMaximumSize(QSize(16777215, 30))
+        self.baud_comboBox_2.setFont(font)
+        self.baud_comboBox_2.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.gridLayout_27.addWidget(self.baud_comboBox_2, 0, 1, 1, 1)
+
+        self.com_comboBox_2 = QComboBox(self.frame_34)
+        self.com_comboBox_2.setObjectName(u"com_comboBox_2")
+        sizePolicy2.setHeightForWidth(self.com_comboBox_2.sizePolicy().hasHeightForWidth())
+        self.com_comboBox_2.setSizePolicy(sizePolicy2)
+        self.com_comboBox_2.setMaximumSize(QSize(16777215, 30))
+        self.com_comboBox_2.setFont(font)
+        self.com_comboBox_2.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.gridLayout_27.addWidget(self.com_comboBox_2, 0, 0, 1, 1)
+
+
+        self.verticalLayout_7.addWidget(self.frame_34)
+
+        self.verticalSpacer_3 = QSpacerItem(20, 26, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+
+        self.verticalLayout_7.addItem(self.verticalSpacer_3)
+
+
+        self.gridLayout_25.addWidget(self.frame_29, 0, 0, 1, 1)
+
+
+        self.gridLayout.addWidget(self.connection_wid_2, 0, 0, 1, 1)
+
+        self.Received_wid_2 = QWidget(self.settings_tab)
+        self.Received_wid_2.setObjectName(u"Received_wid_2")
+        sizePolicy4.setHeightForWidth(self.Received_wid_2.sizePolicy().hasHeightForWidth())
+        self.Received_wid_2.setSizePolicy(sizePolicy4)
+        self.Received_wid_2.setMaximumSize(QSize(16777215, 16777215))
+        self.gridLayout_28 = QGridLayout(self.Received_wid_2)
+        self.gridLayout_28.setObjectName(u"gridLayout_28")
+        self.frame_38 = QFrame(self.Received_wid_2)
+        self.frame_38.setObjectName(u"frame_38")
+        sizePolicy.setHeightForWidth(self.frame_38.sizePolicy().hasHeightForWidth())
+        self.frame_38.setSizePolicy(sizePolicy)
+        self.frame_38.setMaximumSize(QSize(16777215, 16777215))
+        self.frame_38.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_38.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_31 = QGridLayout(self.frame_38)
+        self.gridLayout_31.setObjectName(u"gridLayout_31")
+        self.gridLayout_31.setContentsMargins(0, 0, 0, 0)
+        self.frame_40 = QFrame(self.frame_38)
+        self.frame_40.setObjectName(u"frame_40")
+        self.frame_40.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_40.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_6 = QHBoxLayout(self.frame_40)
+        self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
+        self.horizontalLayout_6.setContentsMargins(0, 0, 0, 0)
+        self.label_21 = QLabel(self.frame_40)
+        self.label_21.setObjectName(u"label_21")
+        self.label_21.setFont(font)
+        self.label_21.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+
+        self.horizontalLayout_6.addWidget(self.label_21)
+
+        self.horizontalSpacer_8 = QSpacerItem(490, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_6.addItem(self.horizontalSpacer_8)
+
+        self.clear_p_2 = QPushButton(self.frame_40)
+        self.clear_p_2.setObjectName(u"clear_p_2")
+        sizePolicy.setHeightForWidth(self.clear_p_2.sizePolicy().hasHeightForWidth())
+        self.clear_p_2.setSizePolicy(sizePolicy)
+        self.clear_p_2.setMaximumSize(QSize(80, 16777215))
+        self.clear_p_2.setStyleSheet(u"/* ON Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"	border-radius: 10px;\n"
+"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;\n"
+"	\n"
+"    background-color: #0B1D51; /*green */\n"
+"    color: #FFE3A9; /*font color*/\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ON Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #725CAD; /* Gray */\n"
+"    color: #FFE3A9;\n"
+"    border: 0px solid #1B5E20;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"/* ON Buttons - HOVER */\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #173258; /* darker green */\n"
+"    color: #FFE3A9;\n"
+"	border-radius: 5px;\n"
+"\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #B8CFCE;\n"
+"	border-radius: 5px;\n"
+"    padding-bottom: 2px;\n"
+" color: #0B1D51; /*font color*/\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"")
+
+        self.horizontalLayout_6.addWidget(self.clear_p_2)
+
+
+        self.gridLayout_31.addWidget(self.frame_40, 0, 0, 1, 1)
+
+        self.frame_41 = QFrame(self.frame_38)
+        self.frame_41.setObjectName(u"frame_41")
+        self.frame_41.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_41.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_13 = QHBoxLayout(self.frame_41)
+        self.horizontalLayout_13.setSpacing(9)
+        self.horizontalLayout_13.setObjectName(u"horizontalLayout_13")
+        self.horizontalLayout_13.setContentsMargins(0, 0, 0, 0)
+        self.send_lineEdit_2 = QLineEdit(self.frame_41)
+        self.send_lineEdit_2.setObjectName(u"send_lineEdit_2")
+        sizePolicy4.setHeightForWidth(self.send_lineEdit_2.sizePolicy().hasHeightForWidth())
+        self.send_lineEdit_2.setSizePolicy(sizePolicy4)
+        self.send_lineEdit_2.setFont(font2)
+        self.send_lineEdit_2.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #f1f1f1\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.horizontalLayout_13.addWidget(self.send_lineEdit_2)
+
+        self.send_p_2 = QPushButton(self.frame_41)
+        self.send_p_2.setObjectName(u"send_p_2")
+        sizePolicy.setHeightForWidth(self.send_p_2.sizePolicy().hasHeightForWidth())
+        self.send_p_2.setSizePolicy(sizePolicy)
+        self.send_p_2.setMinimumSize(QSize(90, 30))
+        self.send_p_2.setMaximumSize(QSize(90, 16777215))
+        self.send_p_2.setFont(font)
+        self.send_p_2.setStyleSheet(u"/* ON Buttons - UNCLICKED */\n"
+"QPushButton{\n"
+"	border-radius: 10px;\n"
+"    background-color: #2ca99f; /*green */\n"
+"    color: #ffffff; /*font color*/\n"
+"		font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 17px;\n"
+"\n"
+"}\n"
+"\n"
+"/* ON Buttons - CLICKED/ACTIVE */\n"
+"QPushButton:checked {\n"
+"    background-color: #878787; /* Gray */\n"
+"    color: white;\n"
+"    border: 0px solid #1B5E20;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"/* ON Buttons - HOVER */\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #207e76; /* darker  */\n"
+"    color: white;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #10413c;\n"
+"	border-radius: 10px;\n"
+"	font: 700 12pt \"Segoe UI\";\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"")
+        self.send_p_2.setIcon(icon2)
+
+        self.horizontalLayout_13.addWidget(self.send_p_2)
+
+
+        self.gridLayout_31.addWidget(self.frame_41, 2, 0, 1, 1)
+
+        self.rec_textBrowser_2 = QTextBrowser(self.frame_38)
+        self.rec_textBrowser_2.setObjectName(u"rec_textBrowser_2")
+        sizePolicy7.setHeightForWidth(self.rec_textBrowser_2.sizePolicy().hasHeightForWidth())
+        self.rec_textBrowser_2.setSizePolicy(sizePolicy7)
+        self.rec_textBrowser_2.setFont(font2)
+        self.rec_textBrowser_2.setStyleSheet(u"\n"
+"\n"
+"QTextBrowser{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #f1f1f1\n"
+"}\n"
+"QTextBrowser:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QTextBrowser:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.gridLayout_31.addWidget(self.rec_textBrowser_2, 1, 0, 1, 1)
+
+        self.widget_3 = QWidget(self.frame_38)
+        self.widget_3.setObjectName(u"widget_3")
+
+        self.gridLayout_31.addWidget(self.widget_3, 1, 1, 1, 1)
+
+
+        self.gridLayout_28.addWidget(self.frame_38, 0, 0, 1, 1)
+
+
+        self.gridLayout.addWidget(self.Received_wid_2, 2, 0, 1, 1)
+
+        self.Img_wid_2 = QWidget(self.settings_tab)
+        self.Img_wid_2.setObjectName(u"Img_wid_2")
+        sizePolicy.setHeightForWidth(self.Img_wid_2.sizePolicy().hasHeightForWidth())
+        self.Img_wid_2.setSizePolicy(sizePolicy)
+        self.Img_wid_2.setMaximumSize(QSize(800, 533))
+        self.Img_wid_2.setSizeIncrement(QSize(750, 400))
+        self.vbc_lbl_2 = QLabel(self.Img_wid_2)
+        self.vbc_lbl_2.setObjectName(u"vbc_lbl_2")
+        self.vbc_lbl_2.setGeometry(QRect(88, 237, 89, 25))
+        self.vbc_lbl_2.setFont(font)
+        self.vbc_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vbc_lbl_2.setScaledContents(True)
+        self.iload_lbl_2 = QLabel(self.Img_wid_2)
+        self.iload_lbl_2.setObjectName(u"iload_lbl_2")
+        self.iload_lbl_2.setGeometry(QRect(664, 72, 85, 25))
+        self.iload_lbl_2.setFont(font)
+        self.iload_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.iload_lbl_2.setScaledContents(True)
+        self.vload_lbl_2 = QLabel(self.Img_wid_2)
+        self.vload_lbl_2.setObjectName(u"vload_lbl_2")
+        self.vload_lbl_2.setGeometry(QRect(665, 42, 85, 25))
+        self.vload_lbl_2.setFont(font)
+        self.vload_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vload_lbl_2.setScaledContents(True)
+        self.itotal1_lbl_2 = QLabel(self.Img_wid_2)
+        self.itotal1_lbl_2.setObjectName(u"itotal1_lbl_2")
+        self.itotal1_lbl_2.setGeometry(QRect(368, 129, 69, 25))
+        self.itotal1_lbl_2.setFont(font)
+        self.itotal1_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.itotal1_lbl_2.setScaledContents(True)
+        self.vab_lbl_2 = QLabel(self.Img_wid_2)
+        self.vab_lbl_2.setObjectName(u"vab_lbl_2")
+        self.vab_lbl_2.setGeometry(QRect(87, 192, 61, 25))
+        self.vab_lbl_2.setFont(font)
+        self.vab_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vab_lbl_2.setScaledContents(True)
+        self.vca_lbl_2 = QLabel(self.Img_wid_2)
+        self.vca_lbl_2.setObjectName(u"vca_lbl_2")
+        self.vca_lbl_2.setGeometry(QRect(88, 282, 85, 25))
+        self.vca_lbl_2.setFont(font)
+        self.vca_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vca_lbl_2.setScaledContents(True)
+        self.vrec_lbl_2 = QLabel(self.Img_wid_2)
+        self.vrec_lbl_2.setObjectName(u"vrec_lbl_2")
+        self.vrec_lbl_2.setGeometry(QRect(366, 72, 65, 25))
+        self.vrec_lbl_2.setFont(font)
+        self.vrec_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.vrec_lbl_2.setScaledContents(True)
+        self.ibat_lbl_2 = QLabel(self.Img_wid_2)
+        self.ibat_lbl_2.setObjectName(u"ibat_lbl_2")
+        self.ibat_lbl_2.setGeometry(QRect(568, 201, 85, 25))
+        self.ibat_lbl_2.setFont(font)
+        self.ibat_lbl_2.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;\n"
+"	color:#6d0c1c;")
+        self.gridLayout_11 = QGridLayout(self.Img_wid_2)
+        self.gridLayout_11.setObjectName(u"gridLayout_11")
+        self.sys_img_2 = QLabel(self.Img_wid_2)
+        self.sys_img_2.setObjectName(u"sys_img_2")
+        self.sys_img_2.setMinimumSize(QSize(0, 0))
+        self.sys_img_2.setMaximumSize(QSize(750, 400))
+        self.sys_img_2.setPixmap(QPixmap(u":/resources/Capture2.JPG"))
+        self.sys_img_2.setScaledContents(True)
+
+        self.gridLayout_11.addWidget(self.sys_img_2, 0, 0, 1, 1)
+
+        self.sys_img_2.raise_()
+        self.vbc_lbl_2.raise_()
+        self.iload_lbl_2.raise_()
+        self.vload_lbl_2.raise_()
+        self.itotal1_lbl_2.raise_()
+        self.vab_lbl_2.raise_()
+        self.vca_lbl_2.raise_()
+        self.vrec_lbl_2.raise_()
+        self.ibat_lbl_2.raise_()
+
+        self.gridLayout.addWidget(self.Img_wid_2, 1, 0, 1, 1)
+
+        self.Table_wid = QWidget(self.settings_tab)
+        self.Table_wid.setObjectName(u"Table_wid")
+        self.gridLayout_12 = QGridLayout(self.Table_wid)
+        self.gridLayout_12.setObjectName(u"gridLayout_12")
+        self.groupBox_3 = QGroupBox(self.Table_wid)
+        self.groupBox_3.setObjectName(u"groupBox_3")
+        self.groupBox_3.setFont(font)
+        self.groupBox_3.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 19px;")
+        self.verticalLayout_5 = QVBoxLayout(self.groupBox_3)
+        self.verticalLayout_5.setObjectName(u"verticalLayout_5")
+        self.frame_28 = QFrame(self.groupBox_3)
+        self.frame_28.setObjectName(u"frame_28")
+        self.frame_28.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_28.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_9 = QGridLayout(self.frame_28)
+        self.gridLayout_9.setObjectName(u"gridLayout_9")
+        self.frame_18 = QFrame(self.frame_28)
+        self.frame_18.setObjectName(u"frame_18")
+        self.frame_18.setMaximumSize(QSize(16777215, 100))
+        self.frame_18.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_18.setFrameShadow(QFrame.Shadow.Plain)
+        self.gridLayout_38 = QGridLayout(self.frame_18)
+        self.gridLayout_38.setObjectName(u"gridLayout_38")
+        self.gridLayout_38.setContentsMargins(-1, 9, -1, 9)
+        self.frame_12 = QFrame(self.frame_18)
+        self.frame_12.setObjectName(u"frame_12")
+        sizePolicy7.setHeightForWidth(self.frame_12.sizePolicy().hasHeightForWidth())
+        self.frame_12.setSizePolicy(sizePolicy7)
+        self.frame_12.setMaximumSize(QSize(300, 16777215))
+        self.frame_12.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_12.setFrameShadow(QFrame.Shadow.Plain)
+        self.verticalLayout_6 = QVBoxLayout(self.frame_12)
+        self.verticalLayout_6.setObjectName(u"verticalLayout_6")
+        self.verticalLayout_6.setContentsMargins(-1, 9, -1, 20)
+        self.label_54 = QLabel(self.frame_12)
+        self.label_54.setObjectName(u"label_54")
+        self.label_54.setFont(font)
+        self.label_54.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;")
+
+        self.verticalLayout_6.addWidget(self.label_54)
+
+        self.settingPara_combobox = QComboBox(self.frame_12)
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.addItem("")
+        self.settingPara_combobox.setObjectName(u"settingPara_combobox")
+        sizePolicy2.setHeightForWidth(self.settingPara_combobox.sizePolicy().hasHeightForWidth())
+        self.settingPara_combobox.setSizePolicy(sizePolicy2)
+        self.settingPara_combobox.setMaximumSize(QSize(16777215, 200))
+        self.settingPara_combobox.setFont(font)
+        self.settingPara_combobox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.verticalLayout_6.addWidget(self.settingPara_combobox)
+
+
+        self.gridLayout_38.addWidget(self.frame_12, 0, 1, 1, 1)
+
+        self.frame_3 = QFrame(self.frame_18)
+        self.frame_3.setObjectName(u"frame_3")
+        self.frame_3.setMaximumSize(QSize(150, 16777215))
+        self.frame_3.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_3.setFrameShadow(QFrame.Shadow.Plain)
+        self.verticalLayout_3 = QVBoxLayout(self.frame_3)
+        self.verticalLayout_3.setObjectName(u"verticalLayout_3")
+        self.verticalLayout_3.setContentsMargins(-1, 9, -1, 20)
+        self.label_55 = QLabel(self.frame_3)
+        self.label_55.setObjectName(u"label_55")
+        self.label_55.setFont(font)
+        self.label_55.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;")
+
+        self.verticalLayout_3.addWidget(self.label_55)
+
+        self.table_comboBox = QComboBox(self.frame_3)
+        self.table_comboBox.addItem("")
+        self.table_comboBox.addItem("")
+        self.table_comboBox.addItem("")
+        self.table_comboBox.addItem("")
+        self.table_comboBox.setObjectName(u"table_comboBox")
+        sizePolicy2.setHeightForWidth(self.table_comboBox.sizePolicy().hasHeightForWidth())
+        self.table_comboBox.setSizePolicy(sizePolicy2)
+        self.table_comboBox.setMaximumSize(QSize(16777215, 30))
+        self.table_comboBox.setFont(font)
+        self.table_comboBox.setStyleSheet(u"QComboBox {\n"
+"    border: 1px solid #ccc;\n"
+"    border-radius: 10px;\n"
+"    padding: 5px;\n"
+"    padding-right: 25px; /* Leave space for the arrow */\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 14px;    \n"
+"	background: #dedede\n"
+"}\n"
+"\n"
+"QComboBox::drop-down {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: top right;\n"
+"    width: 20px;\n"
+"    border-left: 1px solid #ccc;\n"
+"    border-top-right-radius: 10px;\n"
+"    border-bottom-right-radius: 10px;\n"
+"    background: #dedede;\n"
+"}\n"
+"\n"
+"QComboBox::down-arrow {\n"
+"    image:url(:/resources/down-arrow.png);\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"}\n"
+"")
+
+        self.verticalLayout_3.addWidget(self.table_comboBox)
+
+
+        self.gridLayout_38.addWidget(self.frame_3, 0, 0, 1, 1)
+
+        self.horizontalSpacer_5 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_38.addItem(self.horizontalSpacer_5, 0, 2, 1, 1)
+
+
+        self.gridLayout_9.addWidget(self.frame_18, 0, 0, 1, 1)
+
+        self.frame_25 = QFrame(self.frame_28)
+        self.frame_25.setObjectName(u"frame_25")
+        self.frame_25.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_25.setFrameShadow(QFrame.Shadow.Plain)
+        self.verticalLayout = QVBoxLayout(self.frame_25)
+        self.verticalLayout.setObjectName(u"verticalLayout")
+        self.table = QTableWidget(self.frame_25)
+        if (self.table.columnCount() < 3):
+            self.table.setColumnCount(3)
+        if (self.table.rowCount() < 91):
+            self.table.setRowCount(91)
+        font3 = QFont()
+        font3.setFamilies([u"Roboto Black"])
+        font3.setPointSize(12)
+        __qtablewidgetitem = QTableWidgetItem()
+        __qtablewidgetitem.setFont(font3);
+        self.table.setItem(0, 0, __qtablewidgetitem)
+        self.table.setObjectName(u"table")
+        font4 = QFont()
+        font4.setFamilies([u"Segoe UI"])
+        font4.setPointSize(14)
+        font4.setBold(True)
+        font4.setItalic(False)
+        self.table.setFont(font4)
+        self.table.setStyleSheet(u"QTableWidget {\n"
+"    border: 1px solid #3c3f41;\n"
+"    border-radius: 8px;\n"
+"    background-color: #393E46;\n"
+"    gridline-color: #948979;\n"
+"  \n"
+"	font: 700 14pt \"Segoe UI\";\n"
+"    color: #F2E2B1;\n"
+"    selection-background-color: #4E6688;\n"
+"    selection-color: white;\n"
+"}\n"
+"\n"
+"/* This removes the white corner area */\n"
+"QTableCornerButton::section {\n"
+"    background-color: #222831;\n"
+"    border: none;\n"
+"    border-top-left-radius: 8px;\n"
+"}\n"
+"\n"
+"QHeaderView {\n"
+"    background-color: #222831;  /* Matches header section color */\n"
+"    border-top-left-radius: 8px;\n"
+"    border-top-right-radius: 8px;\n"
+"}\n"
+"\n"
+"QHeaderView::section {\n"
+"    background-color: #222831;\n"
+"    color: #EAE4D5;\n"
+"    font-weight: 1000;\n"
+"    padding: 6px;\n"
+"    border: none;\n"
+"}\n"
+"\n"
+"/* First/last section rounding */\n"
+"QHeaderView::section:first {\n"
+"    border-top-left-radius: 8px;\n"
+"}\n"
+"\n"
+"QHeaderView::section:last {\n"
+"    border-top-right-radius: 8px;\n"
+"}\n"
+""
+                        "\n"
+"QTableWidget::item {\n"
+"    padding: 3px;\n"
+"    border: none;\n"
+"    background-color: #393E46;\n"
+"}\n"
+"\n"
+"QTableWidget::item:selected {\n"
+"    background-color: #948979;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* ===== Scrollbar Styling ===== */\n"
+"QScrollBar:vertical {\n"
+"    background: #1f222e;\n"
+"    width: 14px;\n"
+"    margin: 0px 0 2px 0;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QScrollBar::handle:vertical {\n"
+"    background: #4a5568;\n"
+"    min-height: 20px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QScrollBar::handle:vertical:hover {\n"
+"    background: #6d75a1;\n"
+"}\n"
+"\n"
+"QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {\n"
+"    background: none;\n"
+"    height: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"QScrollBar:horizontal {\n"
+"    background: #1f222e;\n"
+"    height: 14px;\n"
+"    margin: 0 2px 0 2px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+""
+                        "QScrollBar::handle:horizontal {\n"
+"    background: #4a5568;\n"
+"    min-width: 20px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QScrollBar::handle:horizontal:hover {\n"
+"    background: #6d75a1;\n"
+"}\n"
+"\n"
+"QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {\n"
+"    background: none;\n"
+"    width: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {\n"
+"    background: none;\n"
+"}")
+        self.table.setLineWidth(1)
+        self.table.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
+        self.table.setWordWrap(False)
+        self.table.setRowCount(91)
+        self.table.setColumnCount(3)
+        self.table.horizontalHeader().setMinimumSectionSize(46)
+        self.table.verticalHeader().setVisible(False)
+
+        self.verticalLayout.addWidget(self.table)
+
+
+        self.gridLayout_9.addWidget(self.frame_25, 2, 0, 1, 1)
+
+        self.frame_13 = QFrame(self.frame_28)
+        self.frame_13.setObjectName(u"frame_13")
+        self.frame_13.setMaximumSize(QSize(16777215, 50))
+        self.frame_13.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_13.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_2 = QHBoxLayout(self.frame_13)
+        self.horizontalLayout_2.setSpacing(6)
+        self.horizontalLayout_2.setObjectName(u"horizontalLayout_2")
+        self.horizontalLayout_2.setContentsMargins(17, 7, 17, 7)
+        self.frame_15 = QFrame(self.frame_13)
+        self.frame_15.setObjectName(u"frame_15")
+        self.frame_15.setMaximumSize(QSize(117, 55))
+        self.frame_15.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_15.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_8 = QHBoxLayout(self.frame_15)
+        self.horizontalLayout_8.setSpacing(0)
+        self.horizontalLayout_8.setObjectName(u"horizontalLayout_8")
+        self.horizontalLayout_8.setContentsMargins(0, 0, 0, 0)
+        self.label_53 = QLabel(self.frame_15)
+        self.label_53.setObjectName(u"label_53")
+        self.label_53.setFont(font)
+        self.label_53.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;")
+
+        self.horizontalLayout_8.addWidget(self.label_53)
+
+        self.startaddr_lineEdit = QLineEdit(self.frame_15)
+        self.startaddr_lineEdit.setObjectName(u"startaddr_lineEdit")
+        sizePolicy.setHeightForWidth(self.startaddr_lineEdit.sizePolicy().hasHeightForWidth())
+        self.startaddr_lineEdit.setSizePolicy(sizePolicy)
+        self.startaddr_lineEdit.setMaximumSize(QSize(70, 50))
+        self.startaddr_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #f1f1f1\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.horizontalLayout_8.addWidget(self.startaddr_lineEdit)
+
+
+        self.horizontalLayout_2.addWidget(self.frame_15)
+
+        self.frame_22 = QFrame(self.frame_13)
+        self.frame_22.setObjectName(u"frame_22")
+        self.frame_22.setMaximumSize(QSize(117, 55))
+        self.frame_22.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_22.setFrameShadow(QFrame.Shadow.Plain)
+        self.horizontalLayout_9 = QHBoxLayout(self.frame_22)
+        self.horizontalLayout_9.setSpacing(0)
+        self.horizontalLayout_9.setObjectName(u"horizontalLayout_9")
+        self.horizontalLayout_9.setContentsMargins(0, 0, 0, 0)
+        self.label_56 = QLabel(self.frame_22)
+        self.label_56.setObjectName(u"label_56")
+        self.label_56.setFont(font)
+        self.label_56.setStyleSheet(u"font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;")
+
+        self.horizontalLayout_9.addWidget(self.label_56)
+
+        self.endaddr_lineEdit = QLineEdit(self.frame_22)
+        self.endaddr_lineEdit.setObjectName(u"endaddr_lineEdit")
+        sizePolicy.setHeightForWidth(self.endaddr_lineEdit.sizePolicy().hasHeightForWidth())
+        self.endaddr_lineEdit.setSizePolicy(sizePolicy)
+        self.endaddr_lineEdit.setMaximumSize(QSize(70, 50))
+        self.endaddr_lineEdit.setStyleSheet(u"QLineEdit{\n"
+"    border: 1px solid rgb(120, 120, 120);\n"
+"    border-radius: 8px;\n"
+"    padding-left: 2px;\n"
+"    margin: 1px;\n"
+"	background-color: #f1f1f1\n"
+"}\n"
+"QLineEdit:hover{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"QLineEdit:focus{\n"
+"    border: 1px solid rgb(43, 43, 43);\n"
+"    \n"
+"}\n"
+"")
+
+        self.horizontalLayout_9.addWidget(self.endaddr_lineEdit)
+
+
+        self.horizontalLayout_2.addWidget(self.frame_22)
+
+        self.horizontalSpacer_3 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_2.addItem(self.horizontalSpacer_3)
+
+        self.refreshTable_pb = QPushButton(self.frame_13)
+        self.refreshTable_pb.setObjectName(u"refreshTable_pb")
+        sizePolicy8 = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Preferred)
+        sizePolicy8.setHorizontalStretch(0)
+        sizePolicy8.setVerticalStretch(0)
+        sizePolicy8.setHeightForWidth(self.refreshTable_pb.sizePolicy().hasHeightForWidth())
+        self.refreshTable_pb.setSizePolicy(sizePolicy8)
+        self.refreshTable_pb.setMinimumSize(QSize(100, 20))
+        self.refreshTable_pb.setFont(font)
+        self.refreshTable_pb.setStyleSheet(u"\n"
+"\n"
+"QPushButton{\n"
+"background-color: #C2FBD7;\n"
+"border-radius: 4px;\n"
+"border-width: 0;\n"
+"color: #008000;\n"
+"		font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"height: 50px;\n"
+"padding: 5px;\n"
+"}\n"
+"\n"
+"QPushButton:hover{\n"
+"background-color: #AFE6C3;\n"
+"}\n"
+"\n"
+"\n"
+"\n"
+"QPushButton:pressed {\n"
+"    padding-bottom: 2px;\n"
+"    background-color: #a2d2b4;\n"
+"}\n"
+"\n"
+"QPushButton:disabled {\n"
+"    background-color: #a0a0a0;\n"
+"    color: #dddddd;\n"
+"}\n"
+"")
+        icon5 = QIcon()
+        icon5.addFile(u":/resources/redo.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.refreshTable_pb.setIcon(icon5)
+        self.refreshTable_pb.setCheckable(False)
+        self.refreshTable_pb.setAutoDefault(False)
+
+        self.horizontalLayout_2.addWidget(self.refreshTable_pb)
+
+        self.horizontalSpacer_7 = QSpacerItem(10, 20, QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_2.addItem(self.horizontalSpacer_7)
+
+        self.lockTable_pb = QPushButton(self.frame_13)
+        self.lockTable_pb.setObjectName(u"lockTable_pb")
+        sizePolicy8.setHeightForWidth(self.lockTable_pb.sizePolicy().hasHeightForWidth())
+        self.lockTable_pb.setSizePolicy(sizePolicy8)
+        self.lockTable_pb.setMinimumSize(QSize(100, 20))
+        self.lockTable_pb.setFont(font)
+        self.lockTable_pb.setStyleSheet(u"QPushButton {\n"
+"    padding: 5px;\n"
+"    border-radius: 4px;\n"
+"    background-color: #f44336; /* Default locked color */\n"
+"    color: white;\n"
+"	font-family :\"Segoe UI\";\n"
+"  	font-weight: bold;\n"
+"    font-size: 15px;\n"
+"\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:!checked {\n"
+"    background-color: #4CAF50; /* Unlocked color */\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #b81f2e; /* Darker red when locked+hover */\n"
+"\n"
+"}\n"
+"\n"
+"QPushButton:!checked:hover {\n"
+"    background-color: #367c38; /* Darker green when unlocked+hover */\n"
+"\n"
+"}")
+        icon6 = QIcon()
+        icon6.addFile(u":/resources/unlocked.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        icon6.addFile(u":/resources/lock.png", QSize(), QIcon.Mode.Normal, QIcon.State.On)
+        self.lockTable_pb.setIcon(icon6)
+        self.lockTable_pb.setCheckable(True)
+        self.lockTable_pb.setChecked(True)
+
+        self.horizontalLayout_2.addWidget(self.lockTable_pb)
+
+
+        self.gridLayout_9.addWidget(self.frame_13, 1, 0, 1, 1)
+
+
+        self.verticalLayout_5.addWidget(self.frame_28)
+
+
+        self.gridLayout_12.addWidget(self.groupBox_3, 0, 0, 1, 1)
+
+
+        self.gridLayout.addWidget(self.Table_wid, 0, 1, 3, 1)
+
+        icon7 = QIcon()
+        icon7.addFile(u":/resources/setting.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.Tabs.addTab(self.settings_tab, icon7, "")
+
+        self.gridLayout_22.addWidget(self.Tabs, 0, 0, 1, 1)
+
+        MainWindow.setCentralWidget(self.centralwidget)
+        self.statusBar = QStatusBar(MainWindow)
+        self.statusBar.setObjectName(u"statusBar")
+        font5 = QFont()
+        font5.setPointSize(13)
+        self.statusBar.setFont(font5)
+        MainWindow.setStatusBar(self.statusBar)
+
+        self.retranslateUi(MainWindow)
+
+        self.Tabs.setCurrentIndex(1)
+
+
+        QMetaObject.connectSlotsByName(MainWindow)
+    # setupUi
+
+    def retranslateUi(self, MainWindow):
+        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"MainWindow", None))
+        self.connect_p.setText(QCoreApplication.translate("MainWindow", u"Connect", None))
+        self.groupBox_2.setTitle(QCoreApplication.translate("MainWindow", u"System Control:", None))
+        self.ctrlPnl_groupBox.setTitle(QCoreApplication.translate("MainWindow", u"Control Panel", None))
+        self.batSw_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.rec_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"Buck:", None))
+        self.batSw_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"ByPass:", None))
+        self.sys_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.label_4.setText(QCoreApplication.translate("MainWindow", u"Rectifier:", None))
+        self.rel5_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.label_2.setText(QCoreApplication.translate("MainWindow", u"System:", None))
+        self.label_6.setText(QCoreApplication.translate("MainWindow", u"Bat_SW:", None))
+        self.buck_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.sys_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.rel5_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.label.setText(QCoreApplication.translate("MainWindow", u"Rel 5:", None))
+        self.rec_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.bypass_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.buck_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.bypass_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.label_13.setText(QCoreApplication.translate("MainWindow", u"State:", None))
+        self.state_comboBox.setItemText(0, QCoreApplication.translate("MainWindow", u"Stand_by", None))
+        self.state_comboBox.setItemText(1, QCoreApplication.translate("MainWindow", u"OverLoad_Buck", None))
+        self.state_comboBox.setItemText(2, QCoreApplication.translate("MainWindow", u"CheckInputVoltage", None))
+        self.state_comboBox.setItemText(3, QCoreApplication.translate("MainWindow", u"Pre_Charge", None))
+        self.state_comboBox.setItemText(4, QCoreApplication.translate("MainWindow", u"Normal_Mode", None))
+        self.state_comboBox.setItemText(5, QCoreApplication.translate("MainWindow", u"Buck_Bat_ON", None))
+        self.state_comboBox.setItemText(6, QCoreApplication.translate("MainWindow", u"Bat_Bypass_ON", None))
+        self.state_comboBox.setItemText(7, QCoreApplication.translate("MainWindow", u"Bat_EMPTY", None))
+        self.state_comboBox.setItemText(8, QCoreApplication.translate("MainWindow", u"HiRate_Mode    ", None))
+        self.state_comboBox.setItemText(9, QCoreApplication.translate("MainWindow", u"BoostState", None))
+        self.state_comboBox.setItemText(10, QCoreApplication.translate("MainWindow", u"Earth_Fault_State", None))
+        self.state_comboBox.setItemText(11, QCoreApplication.translate("MainWindow", u"OverTemperature_State", None))
+        self.state_comboBox.setItemText(12, QCoreApplication.translate("MainWindow", u"Buck_Fail", None))
+        self.state_comboBox.setItemText(13, QCoreApplication.translate("MainWindow", u"Short_Circuit", None))
+        self.state_comboBox.setItemText(14, QCoreApplication.translate("MainWindow", u"Mains_Fail", None))
+        self.state_comboBox.setItemText(15, QCoreApplication.translate("MainWindow", u"Rectifier_Fail_State", None))
+        self.state_comboBox.setItemText(16, QCoreApplication.translate("MainWindow", u"Overload_Battery", None))
+        self.state_comboBox.setItemText(17, QCoreApplication.translate("MainWindow", u"State_init", None))
+        self.state_comboBox.setItemText(18, QCoreApplication.translate("MainWindow", u"Test_State", None))
+        self.state_comboBox.setItemText(19, QCoreApplication.translate("MainWindow", u"Closed_Loop_Only", None))
+        self.state_comboBox.setItemText(20, QCoreApplication.translate("MainWindow", u"state_calibration", None))
+        self.state_comboBox.setItemText(21, QCoreApplication.translate("MainWindow", u"BatteryTest", None))
+
+        self.sysCtrl_comboBox.setItemText(0, QCoreApplication.translate("MainWindow", u"Auto/Manual", None))
+        self.sysCtrl_comboBox.setItemText(1, QCoreApplication.translate("MainWindow", u"Select_Relay", None))
+        self.sysCtrl_comboBox.setItemText(2, QCoreApplication.translate("MainWindow", u"XPulseMode", None))
+
+        self.sysCtrl_on_p.setText(QCoreApplication.translate("MainWindow", u"ON", None))
+        self.sysCtrl_off_p.setText(QCoreApplication.translate("MainWindow", u"OFF", None))
+        self.label_23.setText(QCoreApplication.translate("MainWindow", u"Function:", None))
+        self.function_comboBox.setItemText(0, QCoreApplication.translate("MainWindow", u"Modify Calibration", None))
+        self.function_comboBox.setItemText(1, QCoreApplication.translate("MainWindow", u"Factory Reset", None))
+        self.function_comboBox.setItemText(2, QCoreApplication.translate("MainWindow", u"Reset Control", None))
+
+        self.calib_comboBox.setItemText(0, QCoreApplication.translate("MainWindow", u"VAB1", None))
+        self.calib_comboBox.setItemText(1, QCoreApplication.translate("MainWindow", u"VAB2", None))
+        self.calib_comboBox.setItemText(2, QCoreApplication.translate("MainWindow", u"VBC1", None))
+        self.calib_comboBox.setItemText(3, QCoreApplication.translate("MainWindow", u"VBC2", None))
+        self.calib_comboBox.setItemText(4, QCoreApplication.translate("MainWindow", u"VCA1", None))
+        self.calib_comboBox.setItemText(5, QCoreApplication.translate("MainWindow", u"VCA2", None))
+        self.calib_comboBox.setItemText(6, QCoreApplication.translate("MainWindow", u"VR1_1", None))
+        self.calib_comboBox.setItemText(7, QCoreApplication.translate("MainWindow", u"VR1_2", None))
+        self.calib_comboBox.setItemText(8, QCoreApplication.translate("MainWindow", u"VR2_1", None))
+        self.calib_comboBox.setItemText(9, QCoreApplication.translate("MainWindow", u"VR2_2", None))
+        self.calib_comboBox.setItemText(10, QCoreApplication.translate("MainWindow", u"VL1", None))
+        self.calib_comboBox.setItemText(11, QCoreApplication.translate("MainWindow", u"VL2", None))
+        self.calib_comboBox.setItemText(12, QCoreApplication.translate("MainWindow", u"V_P_Bat1", None))
+        self.calib_comboBox.setItemText(13, QCoreApplication.translate("MainWindow", u"V_P_Bat2", None))
+        self.calib_comboBox.setItemText(14, QCoreApplication.translate("MainWindow", u"Ibat1", None))
+        self.calib_comboBox.setItemText(15, QCoreApplication.translate("MainWindow", u"Ibat2", None))
+        self.calib_comboBox.setItemText(16, QCoreApplication.translate("MainWindow", u"Ild1_1", None))
+        self.calib_comboBox.setItemText(17, QCoreApplication.translate("MainWindow", u"Ild1_2", None))
+        self.calib_comboBox.setItemText(18, QCoreApplication.translate("MainWindow", u"Ild2_1", None))
+        self.calib_comboBox.setItemText(19, QCoreApplication.translate("MainWindow", u"Ild2_2", None))
+        self.calib_comboBox.setItemText(20, QCoreApplication.translate("MainWindow", u"Vearth1", None))
+        self.calib_comboBox.setItemText(21, QCoreApplication.translate("MainWindow", u"Vearth2", None))
+        self.calib_comboBox.setItemText(22, QCoreApplication.translate("MainWindow", u"Analog1_1", None))
+        self.calib_comboBox.setItemText(23, QCoreApplication.translate("MainWindow", u"Analog1_2", None))
+        self.calib_comboBox.setItemText(24, QCoreApplication.translate("MainWindow", u"Analog2_1", None))
+        self.calib_comboBox.setItemText(25, QCoreApplication.translate("MainWindow", u"Analog2_2", None))
+        self.calib_comboBox.setItemText(26, QCoreApplication.translate("MainWindow", u"Offset", None))
+
+        self.vbc_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.iload_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vload_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.itotal1_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vab_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vca_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vrec_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.ibat_lbl.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.sys_img.setText("")
+        self.groupBox.setTitle(QCoreApplication.translate("MainWindow", u"Monitor", None))
+        self.label_11.setText(QCoreApplication.translate("MainWindow", u"Flag:", None))
+        self.label_18.setText(QCoreApplication.translate("MainWindow", u"Freq:", None))
+        self.label_20.setText(QCoreApplication.translate("MainWindow", u"State", None))
+        self.label_19.setText(QCoreApplication.translate("MainWindow", u"Alfa(In):", None))
+        self.label_17.setText(QCoreApplication.translate("MainWindow", u"Alfa:", None))
+        self.Rec_groupBox.setTitle(QCoreApplication.translate("MainWindow", u"Recivied Data:", None))
+        self.warning_label.setText(QCoreApplication.translate("MainWindow", u"Warning:", None))
+        self.label_14.setText(QCoreApplication.translate("MainWindow", u"Switch:", None))
+        self.label_12.setText(QCoreApplication.translate("MainWindow", u"Received Data:", None))
+        self.clear_p.setText(QCoreApplication.translate("MainWindow", u"Clear", None))
+        self.send_lineEdit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Write Message", None))
+        self.send_p.setText(QCoreApplication.translate("MainWindow", u"Send", None))
+        self.label_7.setText("")
+        self.Tabs.setTabText(self.Tabs.indexOf(self.system_tab), QCoreApplication.translate("MainWindow", u"System", None))
+        self.connect_p_2.setText(QCoreApplication.translate("MainWindow", u"Connect", None))
+        self.label_21.setText(QCoreApplication.translate("MainWindow", u"Received Data:", None))
+        self.clear_p_2.setText(QCoreApplication.translate("MainWindow", u"Clear", None))
+        self.send_lineEdit_2.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Write Message", None))
+        self.send_p_2.setText(QCoreApplication.translate("MainWindow", u"Send", None))
+        self.vbc_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.iload_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vload_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.itotal1_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vab_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vca_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.vrec_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.ibat_lbl_2.setText(QCoreApplication.translate("MainWindow", u"0", None))
+        self.sys_img_2.setText("")
+        self.groupBox_3.setTitle(QCoreApplication.translate("MainWindow", u"Settings Table", None))
+        self.label_54.setText(QCoreApplication.translate("MainWindow", u"Function:", None))
+        self.settingPara_combobox.setItemText(0, QCoreApplication.translate("MainWindow", u"Recieve Setting Parameters", None))
+        self.settingPara_combobox.setItemText(1, QCoreApplication.translate("MainWindow", u"Send Setting Parameters", None))
+        self.settingPara_combobox.setItemText(2, QCoreApplication.translate("MainWindow", u"Recieve Calibration from Rect", None))
+        self.settingPara_combobox.setItemText(3, QCoreApplication.translate("MainWindow", u"Send Calibration to Rect", None))
+        self.settingPara_combobox.setItemText(4, QCoreApplication.translate("MainWindow", u"Send_FlagMode", None))
+        self.settingPara_combobox.setItemText(5, QCoreApplication.translate("MainWindow", u"Convert Table to CSV File", None))
+        self.settingPara_combobox.setItemText(6, QCoreApplication.translate("MainWindow", u"Load SettPars.csv file", None))
+        self.settingPara_combobox.setItemText(7, QCoreApplication.translate("MainWindow", u"Load calibration .csv file", None))
+        self.settingPara_combobox.setItemText(8, QCoreApplication.translate("MainWindow", u"Load warning .csv file", None))
+        self.settingPara_combobox.setItemText(9, QCoreApplication.translate("MainWindow", u"Load flagMode .csv file", None))
+
+        self.label_55.setText(QCoreApplication.translate("MainWindow", u"Table:", None))
+        self.table_comboBox.setItemText(0, QCoreApplication.translate("MainWindow", u"Warning", None))
+        self.table_comboBox.setItemText(1, QCoreApplication.translate("MainWindow", u"SettPars", None))
+        self.table_comboBox.setItemText(2, QCoreApplication.translate("MainWindow", u"Calibration", None))
+        self.table_comboBox.setItemText(3, QCoreApplication.translate("MainWindow", u"FlagMode", None))
+
+
+        __sortingEnabled = self.table.isSortingEnabled()
+        self.table.setSortingEnabled(False)
+        self.table.setSortingEnabled(__sortingEnabled)
+
+        self.label_53.setText(QCoreApplication.translate("MainWindow", u"Start:", None))
+        self.label_56.setText(QCoreApplication.translate("MainWindow", u"End:", None))
+        self.refreshTable_pb.setText(QCoreApplication.translate("MainWindow", u"Refresh", None))
+        self.lockTable_pb.setText(QCoreApplication.translate("MainWindow", u"Locked", None))
+        self.Tabs.setTabText(self.Tabs.indexOf(self.settings_tab), QCoreApplication.translate("MainWindow", u"Settings", None))
+    # retranslateUi
+

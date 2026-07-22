@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QHBoxLayout" name="horizontalLayout_2">
+       <item>
+        <widget class="QToolButton" name="toolButton">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QToolButton
+{
+    background: #19181c;
+   border: 2px solid #bc3331;
+    border-radius: 18px;
+
+    color: white;
+    padding-left: 14px;
+    padding-right: 14px;
+
+ color: #bc3331;
+
+font: 400 12pt &quot;Segoe UI&quot;;
+}
+
+QToolButton:hover
+{
+    background: #2b181b;
+    border: 2px solid #f33f3f;
+}
+
+QToolButton:pressed
+{
+    background: #47282d;
+}
+
+QToolButton:checked
+{
+    background: #561616;
+    border: 1px solid #4ADE80;
+}
+
+QToolButton:checked:hover
+{
+    background: #431111;
+}</string>
+         </property>
+         <property name="text">
+          <string>POWER OFF</string>
+         </property>
+         <property name="icon">
+          <iconset resource="../qrc.qrc">
+           <normaloff>:/resources/OFF.png</normaloff>:/resources/OFF.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>50</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="popupMode">
+          <enum>QToolButton::ToolButtonPopupMode::DelayedPopup</enum>
+         </property>
+         <property name="toolButtonStyle">
+          <enum>Qt::ToolButtonStyle::ToolButtonTextUnderIcon</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QToolButton" name="toolButton_2">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QToolButton
+{
+    background-color: #161c20;
+
+    border: 2px solid #2E7D32;
+
+    border-radius: 14px;
+
+    color: #4ADE80;
+
+font: 400 12pt &quot;Segoe UI&quot;;
+
+    padding: 10px;
+}
+
+QToolButton:hover
+{
+    background-color: #16231D;
+
+    border: 2px solid #4ADE80;
+}
+
+QToolButton:pressed
+{
+    background-color: #1c4b1e;
+}
+
+
+
+QToolButton:checked
+{
+    background: #1a6b2a;
+    border: 1px solid #4ADE80;
+}
+QToolButton:checked:hover
+{
+    background: #184319;
+}</string>
+         </property>
+         <property name="text">
+          <string>POWER ON</string>
+         </property>
+         <property name="icon">
+          <iconset resource="../qrc.qrc">
+           <normaloff>:/resources/ON.png</normaloff>:/resources/ON.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>50</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="popupMode">
+          <enum>QToolButton::ToolButtonPopupMode::DelayedPopup</enum>
+         </property>
+         <property name="toolButtonStyle">
+          <enum>Qt::ToolButtonStyle::ToolButtonTextUnderIcon</enum>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="../qrc.qrc"/>
+ </resources>
+ <connections/>
+</ui>
