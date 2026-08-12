@@ -1,23 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>CustomQMainWindow</class>
- <widget class="QCustomQMainWindow" name="CustomQMainWindow">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
   <property name="geometry">
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>2090</width>
-    <height>988</height>
+    <width>1778</width>
+    <height>985</height>
    </rect>
   </property>
-  <property name="sizePolicy">
-   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
-    <horstretch>0</horstretch>
-    <verstretch>0</verstretch>
-   </sizepolicy>
-  </property>
   <property name="windowTitle">
-   <string>CustomQMainWindow</string>
+   <string>MainWindow</string>
   </property>
   <property name="styleSheet">
    <string notr="true">QMainWindow {
@@ -37,9 +31,6 @@ QStatusBar::item {
 }</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <property name="styleSheet">
-    <string notr="true"/>
-   </property>
    <layout class="QGridLayout" name="gridLayout">
     <item row="0" column="0" colspan="2">
      <widget class="QWidget" name="title_wid" native="true">
@@ -623,6 +614,9 @@ QLabel#Nav_title
     </item>
     <item row="1" column="1">
      <widget class="QStackedWidget" name="stackedWidget">
+      <property name="currentIndex">
+       <number>5</number>
+      </property>
       <widget class="QWidget" name="page_controlPanel"/>
       <widget class="QWidget" name="page_settings">
        <layout class="QGridLayout" name="gridLayout_23">
@@ -1578,9 +1572,6 @@ QToolButton:checked:hover
                          <property name="toolButtonStyle">
                           <enum>Qt::ToolButtonStyle::ToolButtonTextUnderIcon</enum>
                          </property>
-                         <attribute name="buttonGroup">
-                          <string notr="true">System_Buttons</string>
-                         </attribute>
                         </widget>
                        </item>
                        <item>
@@ -1648,9 +1639,6 @@ QToolButton:checked:hover
                          <property name="toolButtonStyle">
                           <enum>Qt::ToolButtonStyle::ToolButtonTextUnderIcon</enum>
                          </property>
-                         <attribute name="buttonGroup">
-                          <string notr="true">System_Buttons</string>
-                         </attribute>
                         </widget>
                        </item>
                       </layout>
@@ -7760,22 +7748,11 @@ QScrollBar::sub-page:vertical
     </item>
    </layout>
   </widget>
-  <widget class="QStatusBar" name="statusBar"/>
+  <widget class="QStatusBar" name="statusbar"/>
  </widget>
- <customwidgets>
-  <customwidget>
-   <class>QCustomQMainWindow</class>
-   <extends>QMainWindow</extends>
-   <header>Custom_Widgets.QCustomQMainWindow</header>
-   <container>1</container>
-  </customwidget>
- </customwidgets>
  <resources>
   <include location="../qrc.qrc"/>
-  <include location="C:/Users/Admin/.designer/qrc.qrc"/>
+  <include location="C:/Qt/6.8.3/mingw_64/qrc.qrc"/>
  </resources>
  <connections/>
- <buttongroups>
-  <buttongroup name="System_Buttons"/>
- </buttongroups>
 </ui>

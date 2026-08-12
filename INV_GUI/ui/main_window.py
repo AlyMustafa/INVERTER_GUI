@@ -15,27 +15,20 @@ from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
     QFont, QFontDatabase, QGradient, QIcon,
     QImage, QKeySequence, QLinearGradient, QPainter,
     QPalette, QPixmap, QRadialGradient, QTransform)
-from PySide6.QtWidgets import (QApplication, QButtonGroup, QComboBox, QFrame,
-    QGridLayout, QHBoxLayout, QLabel, QListWidget,
-    QListWidgetItem, QPushButton, QSizePolicy, QSpacerItem,
+from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QGridLayout,
+    QHBoxLayout, QLabel, QListWidget, QListWidgetItem,
+    QMainWindow, QPushButton, QSizePolicy, QSpacerItem,
     QStackedWidget, QStatusBar, QTextBrowser, QToolButton,
     QVBoxLayout, QWidget)
-
-from Custom_Widgets.QCustomQMainWindow import QCustomQMainWindow
 import qrc_rc
 import qrc_rc
 
-class Ui_CustomQMainWindow(object):
-    def setupUi(self, CustomQMainWindow):
-        if not CustomQMainWindow.objectName():
-            CustomQMainWindow.setObjectName(u"CustomQMainWindow")
-        CustomQMainWindow.resize(2090, 988)
-        sizePolicy = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Preferred)
-        sizePolicy.setHorizontalStretch(0)
-        sizePolicy.setVerticalStretch(0)
-        sizePolicy.setHeightForWidth(CustomQMainWindow.sizePolicy().hasHeightForWidth())
-        CustomQMainWindow.setSizePolicy(sizePolicy)
-        CustomQMainWindow.setStyleSheet(u"QMainWindow {\n"
+class Ui_MainWindow(object):
+    def setupUi(self, MainWindow):
+        if not MainWindow.objectName():
+            MainWindow.setObjectName(u"MainWindow")
+        MainWindow.resize(1778, 985)
+        MainWindow.setStyleSheet(u"QMainWindow {\n"
 "    background-color: #0f1115;\n"
 "}\n"
 "\n"
@@ -50,18 +43,17 @@ class Ui_CustomQMainWindow(object):
 "QStatusBar::item {\n"
 "    border: none;\n"
 "}")
-        self.centralwidget = QWidget(CustomQMainWindow)
+        self.centralwidget = QWidget(MainWindow)
         self.centralwidget.setObjectName(u"centralwidget")
-        self.centralwidget.setStyleSheet(u"")
         self.gridLayout = QGridLayout(self.centralwidget)
         self.gridLayout.setObjectName(u"gridLayout")
         self.title_wid = QWidget(self.centralwidget)
         self.title_wid.setObjectName(u"title_wid")
-        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Minimum)
-        sizePolicy1.setHorizontalStretch(0)
-        sizePolicy1.setVerticalStretch(0)
-        sizePolicy1.setHeightForWidth(self.title_wid.sizePolicy().hasHeightForWidth())
-        self.title_wid.setSizePolicy(sizePolicy1)
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Minimum)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.title_wid.sizePolicy().hasHeightForWidth())
+        self.title_wid.setSizePolicy(sizePolicy)
         self.gridLayout_3 = QGridLayout(self.title_wid)
         self.gridLayout_3.setObjectName(u"gridLayout_3")
         self.gridLayout_3.setVerticalSpacing(0)
@@ -73,11 +65,11 @@ class Ui_CustomQMainWindow(object):
         self.baud_comboBox = QComboBox(self.title_wid)
         self.baud_comboBox.setObjectName(u"baud_comboBox")
         self.baud_comboBox.setEnabled(True)
-        sizePolicy2 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Maximum)
-        sizePolicy2.setHorizontalStretch(0)
-        sizePolicy2.setVerticalStretch(0)
-        sizePolicy2.setHeightForWidth(self.baud_comboBox.sizePolicy().hasHeightForWidth())
-        self.baud_comboBox.setSizePolicy(sizePolicy2)
+        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Maximum)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.baud_comboBox.sizePolicy().hasHeightForWidth())
+        self.baud_comboBox.setSizePolicy(sizePolicy1)
         self.baud_comboBox.setMaximumSize(QSize(16777215, 30))
         font = QFont()
         font.setFamilies([u"Segoe UI"])
@@ -124,11 +116,11 @@ class Ui_CustomQMainWindow(object):
 
         self.connect_p = QPushButton(self.title_wid)
         self.connect_p.setObjectName(u"connect_p")
-        sizePolicy3 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
-        sizePolicy3.setHorizontalStretch(0)
-        sizePolicy3.setVerticalStretch(0)
-        sizePolicy3.setHeightForWidth(self.connect_p.sizePolicy().hasHeightForWidth())
-        self.connect_p.setSizePolicy(sizePolicy3)
+        sizePolicy2 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
+        sizePolicy2.setHorizontalStretch(0)
+        sizePolicy2.setVerticalStretch(0)
+        sizePolicy2.setHeightForWidth(self.connect_p.sizePolicy().hasHeightForWidth())
+        self.connect_p.setSizePolicy(sizePolicy2)
         self.connect_p.setMinimumSize(QSize(42, 12))
         self.connect_p.setMaximumSize(QSize(16777215, 40))
         self.connect_p.setStyleSheet(u"/* ----- Connect Button Styles ----- */\n"
@@ -190,8 +182,8 @@ class Ui_CustomQMainWindow(object):
         self.com_comboBox = QComboBox(self.title_wid)
         self.com_comboBox.setObjectName(u"com_comboBox")
         self.com_comboBox.setEnabled(True)
-        sizePolicy2.setHeightForWidth(self.com_comboBox.sizePolicy().hasHeightForWidth())
-        self.com_comboBox.setSizePolicy(sizePolicy2)
+        sizePolicy1.setHeightForWidth(self.com_comboBox.sizePolicy().hasHeightForWidth())
+        self.com_comboBox.setSizePolicy(sizePolicy1)
         self.com_comboBox.setMaximumSize(QSize(16777215, 30))
         self.com_comboBox.setFont(font)
         self.com_comboBox.setStyleSheet(u"QComboBox {\n"
@@ -592,8 +584,11 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
         self.btn_sys_off_2 = QToolButton(self.frame_69)
         self.btn_sys_off_2.setObjectName(u"btn_sys_off_2")
-        sizePolicy.setHeightForWidth(self.btn_sys_off_2.sizePolicy().hasHeightForWidth())
-        self.btn_sys_off_2.setSizePolicy(sizePolicy)
+        sizePolicy3 = QSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Preferred)
+        sizePolicy3.setHorizontalStretch(0)
+        sizePolicy3.setVerticalStretch(0)
+        sizePolicy3.setHeightForWidth(self.btn_sys_off_2.sizePolicy().hasHeightForWidth())
+        self.btn_sys_off_2.setSizePolicy(sizePolicy3)
         self.btn_sys_off_2.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -642,8 +637,8 @@ class Ui_CustomQMainWindow(object):
 
         self.btn_sys_on_2 = QToolButton(self.frame_69)
         self.btn_sys_on_2.setObjectName(u"btn_sys_on_2")
-        sizePolicy.setHeightForWidth(self.btn_sys_on_2.sizePolicy().hasHeightForWidth())
-        self.btn_sys_on_2.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.btn_sys_on_2.sizePolicy().hasHeightForWidth())
+        self.btn_sys_on_2.setSizePolicy(sizePolicy3)
         self.btn_sys_on_2.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -716,8 +711,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_9.setContentsMargins(-1, 9, -1, 9)
         self.toolButton_13 = QToolButton(self.frame_71)
         self.toolButton_13.setObjectName(u"toolButton_13")
-        sizePolicy.setHeightForWidth(self.toolButton_13.sizePolicy().hasHeightForWidth())
-        self.toolButton_13.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_13.sizePolicy().hasHeightForWidth())
+        self.toolButton_13.setSizePolicy(sizePolicy3)
         self.toolButton_13.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -764,8 +759,8 @@ class Ui_CustomQMainWindow(object):
 
         self.toolButton_14 = QToolButton(self.frame_71)
         self.toolButton_14.setObjectName(u"toolButton_14")
-        sizePolicy.setHeightForWidth(self.toolButton_14.sizePolicy().hasHeightForWidth())
-        self.toolButton_14.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_14.sizePolicy().hasHeightForWidth())
+        self.toolButton_14.setSizePolicy(sizePolicy3)
         self.toolButton_14.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -834,8 +829,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_33.setObjectName(u"horizontalLayout_33")
         self.toolButton_15 = QToolButton(self.frame_73)
         self.toolButton_15.setObjectName(u"toolButton_15")
-        sizePolicy.setHeightForWidth(self.toolButton_15.sizePolicy().hasHeightForWidth())
-        self.toolButton_15.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_15.sizePolicy().hasHeightForWidth())
+        self.toolButton_15.setSizePolicy(sizePolicy3)
         self.toolButton_15.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -882,8 +877,8 @@ class Ui_CustomQMainWindow(object):
 
         self.toolButton_16 = QToolButton(self.frame_73)
         self.toolButton_16.setObjectName(u"toolButton_16")
-        sizePolicy.setHeightForWidth(self.toolButton_16.sizePolicy().hasHeightForWidth())
-        self.toolButton_16.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_16.sizePolicy().hasHeightForWidth())
+        self.toolButton_16.setSizePolicy(sizePolicy3)
         self.toolButton_16.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -1075,12 +1070,9 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_3 = QHBoxLayout(self.frame_9)
         self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
         self.btn_sys_off = QToolButton(self.frame_9)
-        self.System_Buttons = QButtonGroup(CustomQMainWindow)
-        self.System_Buttons.setObjectName(u"System_Buttons")
-        self.System_Buttons.addButton(self.btn_sys_off)
         self.btn_sys_off.setObjectName(u"btn_sys_off")
-        sizePolicy.setHeightForWidth(self.btn_sys_off.sizePolicy().hasHeightForWidth())
-        self.btn_sys_off.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.btn_sys_off.sizePolicy().hasHeightForWidth())
+        self.btn_sys_off.setSizePolicy(sizePolicy3)
         self.btn_sys_off.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -1126,10 +1118,9 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_3.addWidget(self.btn_sys_off)
 
         self.btn_sys_on = QToolButton(self.frame_9)
-        self.System_Buttons.addButton(self.btn_sys_on)
         self.btn_sys_on.setObjectName(u"btn_sys_on")
-        sizePolicy.setHeightForWidth(self.btn_sys_on.sizePolicy().hasHeightForWidth())
-        self.btn_sys_on.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.btn_sys_on.sizePolicy().hasHeightForWidth())
+        self.btn_sys_on.setSizePolicy(sizePolicy3)
         self.btn_sys_on.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -1200,8 +1191,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_7.setContentsMargins(-1, 9, -1, 9)
         self.toolButton_7 = QToolButton(self.frame_22)
         self.toolButton_7.setObjectName(u"toolButton_7")
-        sizePolicy.setHeightForWidth(self.toolButton_7.sizePolicy().hasHeightForWidth())
-        self.toolButton_7.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_7.sizePolicy().hasHeightForWidth())
+        self.toolButton_7.setSizePolicy(sizePolicy3)
         self.toolButton_7.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -1248,8 +1239,8 @@ class Ui_CustomQMainWindow(object):
 
         self.toolButton_8 = QToolButton(self.frame_22)
         self.toolButton_8.setObjectName(u"toolButton_8")
-        sizePolicy.setHeightForWidth(self.toolButton_8.sizePolicy().hasHeightForWidth())
-        self.toolButton_8.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_8.sizePolicy().hasHeightForWidth())
+        self.toolButton_8.setSizePolicy(sizePolicy3)
         self.toolButton_8.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -1318,8 +1309,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_8.setObjectName(u"horizontalLayout_8")
         self.toolButton_9 = QToolButton(self.frame_29)
         self.toolButton_9.setObjectName(u"toolButton_9")
-        sizePolicy.setHeightForWidth(self.toolButton_9.sizePolicy().hasHeightForWidth())
-        self.toolButton_9.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_9.sizePolicy().hasHeightForWidth())
+        self.toolButton_9.setSizePolicy(sizePolicy3)
         self.toolButton_9.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background: #19181c;\n"
@@ -1366,8 +1357,8 @@ class Ui_CustomQMainWindow(object):
 
         self.toolButton_10 = QToolButton(self.frame_29)
         self.toolButton_10.setObjectName(u"toolButton_10")
-        sizePolicy.setHeightForWidth(self.toolButton_10.sizePolicy().hasHeightForWidth())
-        self.toolButton_10.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.toolButton_10.sizePolicy().hasHeightForWidth())
+        self.toolButton_10.setSizePolicy(sizePolicy3)
         self.toolButton_10.setStyleSheet(u"QToolButton\n"
 "{\n"
 "    background-color: #161c20;\n"
@@ -1445,8 +1436,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_10.setContentsMargins(-1, 0, -1, 0)
         self.inverter_frame = QFrame(self.frame_7)
         self.inverter_frame.setObjectName(u"inverter_frame")
-        sizePolicy1.setHeightForWidth(self.inverter_frame.sizePolicy().hasHeightForWidth())
-        self.inverter_frame.setSizePolicy(sizePolicy1)
+        sizePolicy.setHeightForWidth(self.inverter_frame.sizePolicy().hasHeightForWidth())
+        self.inverter_frame.setSizePolicy(sizePolicy)
         self.inverter_frame.setMinimumSize(QSize(150, 130))
         self.inverter_frame.setStyleSheet(u"QFrame#inverter_frame\n"
 "{\n"
@@ -1664,8 +1655,8 @@ class Ui_CustomQMainWindow(object):
 
         self.inputGrid_frame = QFrame(self.frame_7)
         self.inputGrid_frame.setObjectName(u"inputGrid_frame")
-        sizePolicy1.setHeightForWidth(self.inputGrid_frame.sizePolicy().hasHeightForWidth())
-        self.inputGrid_frame.setSizePolicy(sizePolicy1)
+        sizePolicy.setHeightForWidth(self.inputGrid_frame.sizePolicy().hasHeightForWidth())
+        self.inputGrid_frame.setSizePolicy(sizePolicy)
         self.inputGrid_frame.setMinimumSize(QSize(75, 120))
         self.inputGrid_frame.setStyleSheet(u"\n"
 "QFrame#inputGrid_frame\n"
@@ -1806,8 +1797,8 @@ class Ui_CustomQMainWindow(object):
 
         self.load_frame = QFrame(self.frame_7)
         self.load_frame.setObjectName(u"load_frame")
-        sizePolicy1.setHeightForWidth(self.load_frame.sizePolicy().hasHeightForWidth())
-        self.load_frame.setSizePolicy(sizePolicy1)
+        sizePolicy.setHeightForWidth(self.load_frame.sizePolicy().hasHeightForWidth())
+        self.load_frame.setSizePolicy(sizePolicy)
         self.load_frame.setMinimumSize(QSize(150, 130))
         self.load_frame.setStyleSheet(u"QFrame#load_frame\n"
 "{\n"
@@ -2297,8 +2288,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_69.setContentsMargins(-1, -1, 6, -1)
         self.status_FlgOvrLoad_dot = QLabel(self.info_FlgOvrLoad_frame)
         self.status_FlgOvrLoad_dot.setObjectName(u"status_FlgOvrLoad_dot")
-        sizePolicy.setHeightForWidth(self.status_FlgOvrLoad_dot.sizePolicy().hasHeightForWidth())
-        self.status_FlgOvrLoad_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_FlgOvrLoad_dot.sizePolicy().hasHeightForWidth())
+        self.status_FlgOvrLoad_dot.setSizePolicy(sizePolicy3)
         self.status_FlgOvrLoad_dot.setMinimumSize(QSize(12, 12))
         self.status_FlgOvrLoad_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -2606,8 +2597,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_61.setContentsMargins(-1, -1, 6, -1)
         self.status_upsmode_dot = QLabel(self.info_UpsMode_frame)
         self.status_upsmode_dot.setObjectName(u"status_upsmode_dot")
-        sizePolicy.setHeightForWidth(self.status_upsmode_dot.sizePolicy().hasHeightForWidth())
-        self.status_upsmode_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_upsmode_dot.sizePolicy().hasHeightForWidth())
+        self.status_upsmode_dot.setSizePolicy(sizePolicy3)
         self.status_upsmode_dot.setMinimumSize(QSize(12, 12))
         self.status_upsmode_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -2915,8 +2906,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_65.setContentsMargins(-1, -1, 6, -1)
         self.status_grid_voltage_dot = QLabel(self.info_GridVoltage_frame)
         self.status_grid_voltage_dot.setObjectName(u"status_grid_voltage_dot")
-        sizePolicy.setHeightForWidth(self.status_grid_voltage_dot.sizePolicy().hasHeightForWidth())
-        self.status_grid_voltage_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_grid_voltage_dot.sizePolicy().hasHeightForWidth())
+        self.status_grid_voltage_dot.setSizePolicy(sizePolicy3)
         self.status_grid_voltage_dot.setMinimumSize(QSize(12, 12))
         self.status_grid_voltage_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -3213,8 +3204,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_59.setContentsMargins(-1, -1, 6, -1)
         self.status_pll_dot = QLabel(self.info_Pll_frame)
         self.status_pll_dot.setObjectName(u"status_pll_dot")
-        sizePolicy.setHeightForWidth(self.status_pll_dot.sizePolicy().hasHeightForWidth())
-        self.status_pll_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_pll_dot.sizePolicy().hasHeightForWidth())
+        self.status_pll_dot.setSizePolicy(sizePolicy3)
         self.status_pll_dot.setMinimumSize(QSize(12, 12))
         self.status_pll_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -3522,8 +3513,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_67.setContentsMargins(-1, -1, 6, -1)
         self.status_WrnOvrLoad_dot = QLabel(self.info_WrnOvrLoad_frame)
         self.status_WrnOvrLoad_dot.setObjectName(u"status_WrnOvrLoad_dot")
-        sizePolicy.setHeightForWidth(self.status_WrnOvrLoad_dot.sizePolicy().hasHeightForWidth())
-        self.status_WrnOvrLoad_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_WrnOvrLoad_dot.sizePolicy().hasHeightForWidth())
+        self.status_WrnOvrLoad_dot.setSizePolicy(sizePolicy3)
         self.status_WrnOvrLoad_dot.setMinimumSize(QSize(12, 12))
         self.status_WrnOvrLoad_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -3831,8 +3822,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_73.setContentsMargins(-1, -1, 6, -1)
         self.status_OvrTemp_dot = QLabel(self.info_OvrTemp_frame)
         self.status_OvrTemp_dot.setObjectName(u"status_OvrTemp_dot")
-        sizePolicy.setHeightForWidth(self.status_OvrTemp_dot.sizePolicy().hasHeightForWidth())
-        self.status_OvrTemp_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_OvrTemp_dot.sizePolicy().hasHeightForWidth())
+        self.status_OvrTemp_dot.setSizePolicy(sizePolicy3)
         self.status_OvrTemp_dot.setMinimumSize(QSize(12, 12))
         self.status_OvrTemp_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -4133,8 +4124,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_35.setContentsMargins(-1, -1, 6, -1)
         self.status_dclink_dot = QLabel(self.info_DcLink_frame)
         self.status_dclink_dot.setObjectName(u"status_dclink_dot")
-        sizePolicy.setHeightForWidth(self.status_dclink_dot.sizePolicy().hasHeightForWidth())
-        self.status_dclink_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_dclink_dot.sizePolicy().hasHeightForWidth())
+        self.status_dclink_dot.setSizePolicy(sizePolicy3)
         self.status_dclink_dot.setMinimumSize(QSize(12, 12))
         self.status_dclink_dot.setStyleSheet(u"")
         self.status_dclink_dot.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -4380,8 +4371,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_71.setContentsMargins(-1, -1, 6, -1)
         self.status_InvFail_dot = QLabel(self.info_InvFail_frame)
         self.status_InvFail_dot.setObjectName(u"status_InvFail_dot")
-        sizePolicy.setHeightForWidth(self.status_InvFail_dot.sizePolicy().hasHeightForWidth())
-        self.status_InvFail_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_InvFail_dot.sizePolicy().hasHeightForWidth())
+        self.status_InvFail_dot.setSizePolicy(sizePolicy3)
         self.status_InvFail_dot.setMinimumSize(QSize(12, 12))
         self.status_InvFail_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -4687,8 +4678,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_63.setContentsMargins(-1, -1, 6, -1)
         self.status_freqok_dot = QLabel(self.info_FreqOk_frame)
         self.status_freqok_dot.setObjectName(u"status_freqok_dot")
-        sizePolicy.setHeightForWidth(self.status_freqok_dot.sizePolicy().hasHeightForWidth())
-        self.status_freqok_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_freqok_dot.sizePolicy().hasHeightForWidth())
+        self.status_freqok_dot.setSizePolicy(sizePolicy3)
         self.status_freqok_dot.setMinimumSize(QSize(12, 12))
         self.status_freqok_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -5006,8 +4997,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_31.setContentsMargins(-1, -1, 6, -1)
         self.status_grid_dot = QLabel(self.info_Grid_frame)
         self.status_grid_dot.setObjectName(u"status_grid_dot")
-        sizePolicy.setHeightForWidth(self.status_grid_dot.sizePolicy().hasHeightForWidth())
-        self.status_grid_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_grid_dot.sizePolicy().hasHeightForWidth())
+        self.status_grid_dot.setSizePolicy(sizePolicy3)
         self.status_grid_dot.setMinimumSize(QSize(12, 12))
         self.status_grid_dot.setStyleSheet(u"")
         self.status_grid_dot.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -5255,8 +5246,8 @@ class Ui_CustomQMainWindow(object):
         self.horizontalLayout_77.setContentsMargins(-1, -1, 6, -1)
         self.status_FullBridgeState_dot = QLabel(self.info_FullBridgeState_frame)
         self.status_FullBridgeState_dot.setObjectName(u"status_FullBridgeState_dot")
-        sizePolicy.setHeightForWidth(self.status_FullBridgeState_dot.sizePolicy().hasHeightForWidth())
-        self.status_FullBridgeState_dot.setSizePolicy(sizePolicy)
+        sizePolicy3.setHeightForWidth(self.status_FullBridgeState_dot.sizePolicy().hasHeightForWidth())
+        self.status_FullBridgeState_dot.setSizePolicy(sizePolicy3)
         self.status_FullBridgeState_dot.setMinimumSize(QSize(12, 12))
         self.status_FullBridgeState_dot.setStyleSheet(u"QLabel#gridStatusDot\n"
 "{\n"
@@ -5798,67 +5789,70 @@ class Ui_CustomQMainWindow(object):
 
         self.gridLayout.addWidget(self.stackedWidget, 1, 1, 1, 1)
 
-        CustomQMainWindow.setCentralWidget(self.centralwidget)
-        self.statusBar = QStatusBar(CustomQMainWindow)
-        self.statusBar.setObjectName(u"statusBar")
-        CustomQMainWindow.setStatusBar(self.statusBar)
+        MainWindow.setCentralWidget(self.centralwidget)
+        self.statusbar = QStatusBar(MainWindow)
+        self.statusbar.setObjectName(u"statusbar")
+        MainWindow.setStatusBar(self.statusbar)
 
-        self.retranslateUi(CustomQMainWindow)
+        self.retranslateUi(MainWindow)
 
-        QMetaObject.connectSlotsByName(CustomQMainWindow)
+        self.stackedWidget.setCurrentIndex(5)
+
+
+        QMetaObject.connectSlotsByName(MainWindow)
     # setupUi
 
-    def retranslateUi(self, CustomQMainWindow):
-        CustomQMainWindow.setWindowTitle(QCoreApplication.translate("CustomQMainWindow", u"CustomQMainWindow", None))
-        self.connect_p.setText(QCoreApplication.translate("CustomQMainWindow", u"CONNECT SYSTEM", None))
-        self.PFCGUI.setText(QCoreApplication.translate("CustomQMainWindow", u"INVERTER GUI", None))
-        self.Nav_title.setText(QCoreApplication.translate("CustomQMainWindow", u"NAVIGATION", None))
+    def retranslateUi(self, MainWindow):
+        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"MainWindow", None))
+        self.connect_p.setText(QCoreApplication.translate("MainWindow", u"CONNECT SYSTEM", None))
+        self.PFCGUI.setText(QCoreApplication.translate("MainWindow", u"INVERTER GUI", None))
+        self.Nav_title.setText(QCoreApplication.translate("MainWindow", u"NAVIGATION", None))
         self.toolButton_3.setText("")
-        self.btnDashboard.setText(QCoreApplication.translate("CustomQMainWindow", u"Dashboard", None))
-        self.btnMeasurments.setText(QCoreApplication.translate("CustomQMainWindow", u"Measurments", None))
-        self.btnSettings.setText(QCoreApplication.translate("CustomQMainWindow", u"Settings", None))
-        self.btnCtrlPnl.setText(QCoreApplication.translate("CustomQMainWindow", u"Control Panel", None))
-        self.btnAlarms.setText(QCoreApplication.translate("CustomQMainWindow", u"Alarms", None))
-        self.btnHelp.setText(QCoreApplication.translate("CustomQMainWindow", u"Help", None))
+        self.btnDashboard.setText(QCoreApplication.translate("MainWindow", u"Dashboard", None))
+        self.btnMeasurments.setText(QCoreApplication.translate("MainWindow", u"Measurments", None))
+        self.btnSettings.setText(QCoreApplication.translate("MainWindow", u"Settings", None))
+        self.btnCtrlPnl.setText(QCoreApplication.translate("MainWindow", u"Control Panel", None))
+        self.btnAlarms.setText(QCoreApplication.translate("MainWindow", u"Alarms", None))
+        self.btnHelp.setText(QCoreApplication.translate("MainWindow", u"Help", None))
         self.sys_img_2.setText("")
-        self.tctrl_text_3.setText(QCoreApplication.translate("CustomQMainWindow", u"CONTROL PANEL", None))
-        self.label_4.setText(QCoreApplication.translate("CustomQMainWindow", u"SYSTEM:", None))
-        self.btn_sys_off_2.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.btn_sys_on_2.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.label_5.setText(QCoreApplication.translate("CustomQMainWindow", u"INVERTER:", None))
-        self.toolButton_13.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.toolButton_14.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.label_6.setText(QCoreApplication.translate("CustomQMainWindow", u"GRID:", None))
-        self.toolButton_15.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.toolButton_16.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.tctrl_text.setText(QCoreApplication.translate("CustomQMainWindow", u"CONTROL PANEL", None))
-        self.label.setText(QCoreApplication.translate("CustomQMainWindow", u"SYSTEM:", None))
-        self.btn_sys_off.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.btn_sys_on.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.label_2.setText(QCoreApplication.translate("CustomQMainWindow", u"INVERTER:", None))
-        self.toolButton_7.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.toolButton_8.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.label_3.setText(QCoreApplication.translate("CustomQMainWindow", u"GRID:", None))
-        self.toolButton_9.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER OFF", None))
-        self.toolButton_10.setText(QCoreApplication.translate("CustomQMainWindow", u"POWER ON", None))
-        self.inverter_title_text.setText(QCoreApplication.translate("CustomQMainWindow", u"GRID(INPUT)", None))
-        self.title_13.setText(QCoreApplication.translate("CustomQMainWindow", u"Inv Volt:", None))
-        self.lbl_inv_volt_rms.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.title_14.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Volt:", None))
-        self.lbl_grid_volt_rms.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.title_15.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Freq:", None))
-        self.lbl_grid_freq.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.title_16.setText(QCoreApplication.translate("CustomQMainWindow", u"M_Idx:", None))
+        self.tctrl_text_3.setText(QCoreApplication.translate("MainWindow", u"CONTROL PANEL", None))
+        self.label_4.setText(QCoreApplication.translate("MainWindow", u"SYSTEM:", None))
+        self.btn_sys_off_2.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.btn_sys_on_2.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"INVERTER:", None))
+        self.toolButton_13.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.toolButton_14.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.label_6.setText(QCoreApplication.translate("MainWindow", u"GRID:", None))
+        self.toolButton_15.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.toolButton_16.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.tctrl_text.setText(QCoreApplication.translate("MainWindow", u"CONTROL PANEL", None))
+        self.label.setText(QCoreApplication.translate("MainWindow", u"SYSTEM:", None))
+        self.btn_sys_off.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.btn_sys_on.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.label_2.setText(QCoreApplication.translate("MainWindow", u"INVERTER:", None))
+        self.toolButton_7.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.toolButton_8.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"GRID:", None))
+        self.toolButton_9.setText(QCoreApplication.translate("MainWindow", u"POWER OFF", None))
+        self.toolButton_10.setText(QCoreApplication.translate("MainWindow", u"POWER ON", None))
+        self.inverter_title_text.setText(QCoreApplication.translate("MainWindow", u"GRID(INPUT)", None))
+        self.title_13.setText(QCoreApplication.translate("MainWindow", u"Inv Volt:", None))
+        self.lbl_inv_volt_rms.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.title_14.setText(QCoreApplication.translate("MainWindow", u"Grid Volt:", None))
+        self.lbl_grid_volt_rms.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.title_15.setText(QCoreApplication.translate("MainWindow", u"Grid Freq:", None))
+        self.lbl_grid_freq.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.title_16.setText(QCoreApplication.translate("MainWindow", u"M_Idx:", None))
         self.lbl_modulationIndex.setText("")
-        self.grid_title_text.setText(QCoreApplication.translate("CustomQMainWindow", u" Grid(INPUT)", None))
-        self.title_5.setText(QCoreApplication.translate("CustomQMainWindow", u"I_RMS", None))
+        self.grid_title_text.setText(QCoreApplication.translate("MainWindow", u" Grid(INPUT)", None))
+        self.title_5.setText(QCoreApplication.translate("MainWindow", u"I_RMS", None))
         self.lbl_out_current_rms.setText("")
-        self.title_6.setText(QCoreApplication.translate("CustomQMainWindow", u"DC_Volt:", None))
+        self.title_6.setText(QCoreApplication.translate("MainWindow", u"DC_Volt:", None))
         self.lbl_dcvolt.setText("")
-        self.load_title_text.setText(QCoreApplication.translate("CustomQMainWindow", u"LOAD", None))
-        self.title_17.setText(QCoreApplication.translate("CustomQMainWindow", u"Inv_Volt_RMS:", None))
-        self.Inverter_Voltage_RMS_2.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.frame_52.setStyleSheet(QCoreApplication.translate("CustomQMainWindow", u"QLabel\n"
+        self.load_title_text.setText(QCoreApplication.translate("MainWindow", u"LOAD", None))
+        self.title_17.setText(QCoreApplication.translate("MainWindow", u"Inv_Volt_RMS:", None))
+        self.Inverter_Voltage_RMS_2.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.frame_52.setStyleSheet(QCoreApplication.translate("MainWindow", u"QLabel\n"
 "{\n"
 "    color: #cba4d4;\n"
 "\n"
@@ -5867,63 +5861,63 @@ class Ui_CustomQMainWindow(object):
 "\n"
 "    padding-left: 6px;\n"
 "}", None))
-        self.title_18.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Volt:", None))
-        self.Grid_Voltage_RMS_2.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.title_19.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Volt:", None))
-        self.label_18.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.title_20.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Volt:", None))
-        self.label_19.setText(QCoreApplication.translate("CustomQMainWindow", u"230 v", None))
-        self.systemstatus_title_text.setText(QCoreApplication.translate("CustomQMainWindow", u"SYSTEM STATUS", None))
-        self.label_94.setText(QCoreApplication.translate("CustomQMainWindow", u"Flg Over Load", None))
+        self.title_18.setText(QCoreApplication.translate("MainWindow", u"Grid Volt:", None))
+        self.Grid_Voltage_RMS_2.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.title_19.setText(QCoreApplication.translate("MainWindow", u"Grid Volt:", None))
+        self.label_18.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.title_20.setText(QCoreApplication.translate("MainWindow", u"Grid Volt:", None))
+        self.label_19.setText(QCoreApplication.translate("MainWindow", u"230 v", None))
+        self.systemstatus_title_text.setText(QCoreApplication.translate("MainWindow", u"SYSTEM STATUS", None))
+        self.label_94.setText(QCoreApplication.translate("MainWindow", u"Flg Over Load", None))
         self.status_FlgOvrLoad_dot.setText("")
         self.status_FlgOvrLoad_text.setText("")
-        self.label_90.setText(QCoreApplication.translate("CustomQMainWindow", u"UPS Mode", None))
+        self.label_90.setText(QCoreApplication.translate("MainWindow", u"UPS Mode", None))
         self.status_upsmode_dot.setText("")
         self.status_upsmode_text.setText("")
-        self.label_92.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Voltage", None))
+        self.label_92.setText(QCoreApplication.translate("MainWindow", u"Grid Voltage", None))
         self.status_grid_voltage_dot.setText("")
         self.status_grid_voltage_text.setText("")
-        self.label_89.setText(QCoreApplication.translate("CustomQMainWindow", u"PLL Mode", None))
+        self.label_89.setText(QCoreApplication.translate("MainWindow", u"PLL Mode", None))
         self.status_pll_dot.setText("")
         self.status_pll_text.setText("")
-        self.label_93.setText(QCoreApplication.translate("CustomQMainWindow", u"Wrn Over Load", None))
+        self.label_93.setText(QCoreApplication.translate("MainWindow", u"Wrn Over Load", None))
         self.status_WrnOvrLoad_dot.setText("")
         self.status_WrnOvrLoad_text.setText("")
-        self.label_96.setText(QCoreApplication.translate("CustomQMainWindow", u"Over Temperature", None))
+        self.label_96.setText(QCoreApplication.translate("MainWindow", u"Over Temperature", None))
         self.status_OvrTemp_dot.setText("")
         self.status_OvrTemp_text.setText("")
-        self.label_77.setText(QCoreApplication.translate("CustomQMainWindow", u"DC Link Status", None))
+        self.label_77.setText(QCoreApplication.translate("MainWindow", u"DC Link Status", None))
         self.status_dclink_dot.setText("")
         self.status_dclink_text.setText("")
-        self.label_95.setText(QCoreApplication.translate("CustomQMainWindow", u"Inverter Failture", None))
+        self.label_95.setText(QCoreApplication.translate("MainWindow", u"Inverter Failture", None))
         self.status_InvFail_dot.setText("")
         self.status_InvFail_text.setText("")
-        self.label_91.setText(QCoreApplication.translate("CustomQMainWindow", u"Freq", None))
+        self.label_91.setText(QCoreApplication.translate("MainWindow", u"Freq", None))
         self.status_freqok_dot.setText("")
         self.status_freqok_text.setText("")
-        self.label_75.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Status", None))
+        self.label_75.setText(QCoreApplication.translate("MainWindow", u"Grid Status", None))
         self.status_grid_dot.setText("")
         self.status_grid_text.setText("")
-        self.label_98.setText(QCoreApplication.translate("CustomQMainWindow", u"Full Bridge State", None))
+        self.label_98.setText(QCoreApplication.translate("MainWindow", u"Full Bridge State", None))
         self.status_FullBridgeState_dot.setText("")
         self.status_FullBridgeState_text.setText("")
         self.sys_img.setText("")
-        self.tctrl_text_2.setText(QCoreApplication.translate("CustomQMainWindow", u"EVENT LOG", None))
-        self.btn_clear.setText(QCoreApplication.translate("CustomQMainWindow", u"Clear", None))
-        self.titleText_3.setText(QCoreApplication.translate("CustomQMainWindow", u"EVENT LOG", None))
+        self.tctrl_text_2.setText(QCoreApplication.translate("MainWindow", u"EVENT LOG", None))
+        self.btn_clear.setText(QCoreApplication.translate("MainWindow", u"Clear", None))
+        self.titleText_3.setText(QCoreApplication.translate("MainWindow", u"EVENT LOG", None))
 
         __sortingEnabled = self.listWidget_3.isSortingEnabled()
         self.listWidget_3.setSortingEnabled(False)
         ___qlistwidgetitem = self.listWidget_3.item(0)
-        ___qlistwidgetitem.setText(QCoreApplication.translate("CustomQMainWindow", u"Low Voltage", None));
+        ___qlistwidgetitem.setText(QCoreApplication.translate("MainWindow", u"Low Voltage", None));
         ___qlistwidgetitem1 = self.listWidget_3.item(1)
-        ___qlistwidgetitem1.setText(QCoreApplication.translate("CustomQMainWindow", u"Grid Out of Range", None));
+        ___qlistwidgetitem1.setText(QCoreApplication.translate("MainWindow", u"Grid Out of Range", None));
         ___qlistwidgetitem2 = self.listWidget_3.item(2)
-        ___qlistwidgetitem2.setText(QCoreApplication.translate("CustomQMainWindow", u"Battery Low", None));
+        ___qlistwidgetitem2.setText(QCoreApplication.translate("MainWindow", u"Battery Low", None));
         ___qlistwidgetitem3 = self.listWidget_3.item(3)
-        ___qlistwidgetitem3.setText(QCoreApplication.translate("CustomQMainWindow", u"Over Tempreture", None));
+        ___qlistwidgetitem3.setText(QCoreApplication.translate("MainWindow", u"Over Tempreture", None));
         ___qlistwidgetitem4 = self.listWidget_3.item(4)
-        ___qlistwidgetitem4.setText(QCoreApplication.translate("CustomQMainWindow", u"DC Link Out of Margin", None));
+        ___qlistwidgetitem4.setText(QCoreApplication.translate("MainWindow", u"DC Link Out of Margin", None));
         self.listWidget_3.setSortingEnabled(__sortingEnabled)
 
     # retranslateUi

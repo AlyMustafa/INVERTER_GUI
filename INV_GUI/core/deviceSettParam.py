@@ -13,7 +13,7 @@ import pandas as pd
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QMessageBox,QTableWidget,QTableWidgetItem,QMessageBox
 ,QButtonGroup)
-from ui.main_window import Ui_CustomQMainWindow
+from ui.main_window import Ui_MainWindow
 from PySide6.QtCore import QTimer
 from threading import Lock
 import array

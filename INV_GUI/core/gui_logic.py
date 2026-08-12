@@ -8,7 +8,7 @@ from PySide6.QtWidgets import (
     QApplication, QMainWindow, QMessageBox,QTableWidget,QTableWidgetItem,QMessageBox
 ,QButtonGroup)
 from PySide6.QtCore import QThread, Signal,Qt,QEvent,QTimer,QSettings
-from ui.main_window import Ui_CustomQMainWindow
+from ui.main_window import Ui_MainWindow
 from threading import Lock
 from core.utils import InitializationMixin
 from core.deviceSettParam import DeviceSettParam
@@ -40,7 +40,7 @@ INV_ST4_bound_start = ":ST4" # ":rms"
 
 INV_bound_end = "#*"
 
-class MainApp(QMainWindow, Ui_CustomQMainWindow):
+class MainApp(QMainWindow, Ui_MainWindow):
     """
     Main GUI Application Window.
 

@@ -5,7 +5,7 @@ from PySide6.QtGui import  QGuiApplication, QFont, QFontInfo
 from PySide6.QtWidgets import (
     QApplication,QMessageBox, QWidget)
 from PySide6.QtCore import QThread, Signal,Qt,QEvent,QTimer,QSettings
-from ui.main_window import Ui_CustomQMainWindow
+from ui.main_window import Ui_MainWindow
 import pandas as pd
 from core.serial_thread import SerialThread
 from threading import Lock
@@ -44,7 +44,7 @@ FULL_Bridge_State_flg=10
 
 INV_bound_end = "#*"
 
-class SerialHandler(QThread,Ui_CustomQMainWindow):
+class SerialHandler(QThread,Ui_MainWindow):
     def __init__(self, guilogic = None):
         super().__init__()
         print("SerialHandler initialized")
